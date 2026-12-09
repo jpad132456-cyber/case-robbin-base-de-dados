@@ -1,0 +1,65 @@
+{
+ "carimbo": "20261208T090537Z",
+ "arquivos": [
+  {
+   "arquivo": "sgs.selic.1.json",
+   "serie": "selic",
+   "fonte": "Banco Central, SGS 432: meta da Selic definida pelo Copom (% ao ano), diária",
+   "endereco": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2010&dataFinal=31/12/2019",
+   "consultado_em": "2026-12-08T09:05:37+00:00",
+   "impressao": "77d7535a601aa3da",
+   "pontos": 3652,
+   "primeiro": "2010-01-01",
+   "ultimo": "2019-12-31",
+   "sem_valor": 0
+  },
+  {
+   "arquivo": "sgs.selic.2.json",
+   "serie": "selic",
+   "fonte": "Banco Central, SGS 432: meta da Selic definida pelo Copom (% ao ano), diária",
+   "endereco": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2020&dataFinal=08/12/2026",
+   "consultado_em": "2026-12-08T09:05:37+00:00",
+   "impressao": "e64ebb68a15d98d0",
+   "pontos": 2534,
+   "primeiro": "2020-01-01",
+   "ultimo": "2026-12-08",
+   "sem_valor": 0
+  },
+  {
+   "arquivo": "sgs.inadimplencia_empresas.1.json",
+   "serie": "inadimplencia_empresas",
+   "fonte": "Banco Central, SGS 21083: inadimplência da carteira de crédito, pessoas jurídicas, total (%), mensal",
+   "endereco": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21083/dados?formato=json&dataInicial=01/01/2010&dataFinal=31/12/2019",
+   "consultado_em": "2026-12-08T09:05:37+00:00",
+   "impressao": "6915750370c7135c",
+   "pontos": 106,
+   "primeiro": "2011-03-01",
+   "ultimo": "2019-12-01",
+   "sem_valor": 0
+  },
+  {
+   "arquivo": "sgs.inadimplencia_empresas.2.json",
+   "serie": "inadimplencia_empresas",
+   "fonte": "Banco Central, SGS 21083: inadimplência da carteira de crédito, pessoas jurídicas, total (%), mensal",
+   "endereco": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21083/dados?formato=json&dataInicial=01/01/2020&dataFinal=08/12/2026",
+   "consultado_em": "2026-12-08T09:05:37+00:00",
+   "impressao": "a21b9c99d9742477",
+   "pontos": 82,
+   "primeiro": "2020-01-01",
+   "ultimo": "2026-10-01",
+   "sem_valor": 0
+  },
+  {
+   "arquivo": "sidra.vendas_do_setor.1.json",
+   "serie": "vendas_do_setor",
+   "fonte": "IBGE, Pesquisa Mensal de Comércio, SIDRA 8883: índice de volume de vendas no varejo, veículos, motos, partes e peças, sem ajuste sazonal (2022=100), mensal",
+   "endereco": "https://apisidra.ibge.gov.br/values/t/8883/n1/all/v/7169/p/all/c11046/56736/c85/103159",
+   "consultado_em": "2026-12-08T09:05:37+00:00",
+   "impressao": "95a8dc8212d4f5c2",
+   "pontos": 321,
+   "primeiro": "2000-01-01",
+   "ultimo": "2026-09-01",
+   "sem_valor": 0
+  }
+ ]
+}

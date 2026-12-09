@@ -1,0 +1,3 @@
+# Os arquivos vão byte a byte, sem conversão de fim de linha: a impressão digital
+# da base é calculada sobre o conteúdo, e o de-para aprovado só vale para ela.
+* -text

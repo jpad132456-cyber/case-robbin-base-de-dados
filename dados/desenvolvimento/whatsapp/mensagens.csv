@@ -1,0 +1,739 @@
+chat_id,msg_id,data_hora,remetente,tipo,texto,id_pedido
+CH00309,MSG0410001,07/12/2026 07:26,Diego +55 16 90612-2254,texto,"Primeiro pedido do dia: Borracharia Primavera, aqui em Araraquara.",PED0018407
+CH00309,MSG0410002,07/12/2026 07:27,Diego +55 16 90612-2254,texto,"A Sônia Torres quer 7 pneus de passeio, em medidas variadas, e 3 câmaras de moto aro 18.",PED0018407
+CH00309,MSG0410003,07/12/2026 07:29,Diego +55 16 90612-2254,texto,"Dá cerca de R$ 1.980, em duas parcelas, a última com 56 dias.",PED0018407
+CH00309,MSG0410004,07/12/2026 07:30,Diego +55 16 90612-2254,texto,"O motivo é a safra de laranja, que aumentou o movimento por lá.",PED0018407
+CH00309,MSG0410005,07/12/2026 07:33,Diego +55 16 90612-2254,texto,"Ela compra todo mês, há 5 meses, e paga em dia.",PED0018407
+CH00309,MSG0410006,07/12/2026 07:35,Diego +55 16 90612-2254,texto,Fora do assunto: a Sônia vive me chamando para pescar e eu ainda não consegui ir.,PED0018407
+CH00309,MSG0410007,07/12/2026 07:36,Diego +55 16 90612-2254,texto,Ela gostaria de receber ainda nesta semana.,PED0018407
+CH00309,MSG0410008,07/12/2026 08:40,Diego +55 16 90612-2254,texto,"Kelly Paiva, da Auto Elétrica Paiva, quer fechar bateria e alternador.",PED0018442
+CH00309,MSG0410009,07/12/2026 08:41,Diego +55 16 90612-2254,texto,São R$ 2.900.,PED0018442
+CH00309,MSG0410010,07/12/2026 08:43,Diego +55 16 90612-2254,texto,"É para um serviço que está na oficina, então, quanto antes chegar, melhor.",PED0018442
+CH00309,MSG0410011,07/12/2026 08:46,Diego +55 16 90612-2254,texto,"O prazo lançado é de 56 dias, em 2 vezes.",PED0018442
+CH00309,MSG0410012,07/12/2026 08:47,Diego +55 16 90612-2254,texto,"Pode analisar, por favor?",PED0018442
+CH00309,MSG0410013,07/12/2026 10:05,Diego +55 16 90612-2254,texto,"Olá. Estou com o Luciano Fonseca Costa, da Borracharia e Pneus Pit Stop, em Matão.",PED0018502
+CH00309,MSG0410014,07/12/2026 10:06,Diego +55 16 90612-2254,texto,Antes que eu esqueça: a filha dele passou no vestibular e ele está todo orgulhoso.,PED0018502
+CH00309,MSG0410015,07/12/2026 10:09,Diego +55 16 90612-2254,texto,Ele quer repor o estoque porque diz que o movimento volta agora em dezembro.,PED0018502
+CH00309,MSG0410016,07/12/2026 10:11,Diego +55 16 90612-2254,texto,"São 21 pneus, 15 câmaras de moto e 4 pacotes de válvula.",PED0018502
+CH00309,MSG0410017,07/12/2026 10:13,Diego +55 16 90612-2254,texto,"Total de R$ 7.940, em pagamento único para 30 dias.",PED0018502
+CH00309,MSG0410018,07/12/2026 10:16,Diego +55 16 90612-2254,texto,É mais do que ele costuma levar. A média dele fica em torno de R$ 5.100 por mês.,PED0018502
+CH00309,MSG0410019,07/12/2026 10:18,Diego +55 16 90612-2254,texto,Eu queria separar a mercadoria amanhã. Consegue avaliar ainda hoje?,PED0018502
+CH00309,MSG0410020,07/12/2026 11:17,Diego +55 16 90612-2254,texto,"Bom dia. Tenho um pedido da Auto Peças Costa, de Matão, para vocês olharem.",PED0018540
+CH00309,MSG0410021,07/12/2026 11:18,Diego +55 16 90612-2254,texto,"O João Magalhães Costa quer comprar R$ 18.300, em 60 dias, divididos em 2 vezes.",PED0018540
+CH00309,MSG0410022,07/12/2026 11:20,Diego +55 16 90612-2254,texto,"Já adianto que ele está com boleto vencido com a gente, ainda sem pagar.",PED0018540
+CH00309,MSG0410023,07/12/2026 11:21,Diego +55 16 90612-2254,texto,"Segundo ele, o boleto está parado porque mandou uma peça para garantia e ficou sem resposta.",PED0018540
+CH00309,MSG0410024,07/12/2026 11:23,Diego +55 16 90612-2254,audio,,PED0018540
+CH00309,MSG0410025,07/12/2026 11:26,Diego +55 16 90612-2254,texto,"Mesmo com essa pendência, ele quer fazer a compra. É reposição: são uns 2 anos comprando com a gente, todo mês.",PED0018540
+CH00309,MSG0410026,07/12/2026 11:28,Diego +55 16 90612-2254,texto,"No pedido vão 6 baterias 150 de caminhão, 4 motores de partida de Palio/Uno e bastante filtro.",PED0018540
+CH00309,MSG0410027,07/12/2026 11:30,Diego +55 16 90612-2254,texto,"Corrigindo: são 9 baterias, e não 6.",PED0018540
+CH00309,MSG0410028,07/12/2026 11:31,Diego +55 16 90612-2254,texto,"Tem também correia, pastilha, amortecedor dianteiro do Onix e óleo 15W40 de 20 litros.",PED0018540
+CH00309,MSG0410029,07/12/2026 11:34,Diego +55 16 90612-2254,texto,"Ele precisa da mercadoria até sexta-feira, dia 11.",PED0018540
+CH00309,MSG0410030,07/12/2026 11:36,Diego +55 16 90612-2254,texto,À parte: o João torce para o maior rival do meu time e não perde a chance de me lembrar disso.,PED0018540
+CH00309,MSG0410031,07/12/2026 11:38,Diego +55 16 90612-2254,texto,"Consegue me responder até amanhã? Enquanto isso, vou cobrar aqui na empresa a resposta da garantia.",PED0018540
+CH00309,MSG0410032,07/12/2026 12:30,Diego +55 16 90612-2254,texto,"Boa tarde. Preciso de uma análise para a Borracharia Alvorada, de Matão.",PED0018580
+CH00309,MSG0410033,07/12/2026 12:31,Diego +55 16 90612-2254,texto,A dona é a Elaine Quintana Ramalho.,PED0018580
+CH00309,MSG0410034,07/12/2026 12:33,Diego +55 16 90612-2254,texto,Ela quer repor pneu de passeio e câmara.,PED0018580
+CH00309,MSG0410035,07/12/2026 12:34,Diego +55 16 90612-2254,texto,O movimento de estrada está aumentando com o fim do ano e ela não quer ficar sem mercadoria.,PED0018580
+CH00309,MSG0410036,07/12/2026 12:37,Diego +55 16 90612-2254,texto,"O pedido está em R$ 2.400, para pagar em 45 dias, numa vez só.",PED0018580
+CH00309,MSG0410037,07/12/2026 12:39,Diego +55 16 90612-2254,texto,"É um pouco acima do que ela costuma comprar por mês, que fica perto de R$ 2.000.",PED0018580
+CH00309,MSG0410038,07/12/2026 12:40,Diego +55 16 90612-2254,texto,"Compra com a gente há 3 meses, todo mês, e paga em dia.",PED0018580
+CH00309,MSG0410039,07/12/2026 12:44,Diego +55 16 90612-2254,texto,"Ela precisa receber até quinta, dia 10.",PED0018580
+CH00309,MSG0410040,07/12/2026 12:45,Diego +55 16 90612-2254,texto,Consegue me dar um retorno hoje à tarde? Assim eu já programo a entrega.,PED0018580
+CH00309,MSG0410041,07/12/2026 13:41,Diego +55 16 90612-2254,texto,"Cliente novo para análise: Casa dos Pneus Lima, de Matão.",PED0018610
+CH00309,MSG0410042,07/12/2026 13:42,Diego +55 16 90612-2254,texto,O responsável é o Sandro Coutinho Lima.,PED0018610
+CH00309,MSG0410043,07/12/2026 13:44,Diego +55 16 90612-2254,texto,Ele nunca comprou com a gente. Hoje compra de outro e quer testar o nosso preço e o nosso prazo.,PED0018610
+CH00309,MSG0410044,07/12/2026 13:46,Diego +55 16 90612-2254,texto,"O primeiro pedido tem 12 pneus: 5 aro 14, 3 aro 15 e 4 aro 16.",PED0018610
+CH00309,MSG0410045,07/12/2026 13:47,Diego +55 16 90612-2254,texto,"O valor é de R$ 4.190, para 30 dias.",PED0018610
+CH00309,MSG0410046,07/12/2026 13:50,Diego +55 16 90612-2254,texto,"Não queria deixar o assunto esfriar, ele está esperando a nossa resposta para decidir.",PED0018610
+CH00309,MSG0410047,07/12/2026 13:51,Diego +55 16 90612-2254,texto,Fico no aguardo.,PED0018610
+CH00309,MSG0410048,07/12/2026 14:54,Diego +55 16 90612-2254,texto,"Boa tarde. Preciso de uma análise para a Borracharia do Vale, de Matão.",PED0018642
+CH00309,MSG0410049,07/12/2026 14:55,Diego +55 16 90612-2254,texto,O dono é o Bruno Meireles Castro.,PED0018642
+CH00309,MSG0410050,07/12/2026 14:57,Diego +55 16 90612-2254,texto,Ele quer repor pneu de passeio e câmara.,PED0018642
+CH00309,MSG0410051,07/12/2026 14:58,Diego +55 16 90612-2254,texto,O movimento de estrada está aumentando com o fim do ano e ele não quer ficar sem mercadoria.,PED0018642
+CH00309,MSG0410052,07/12/2026 15:01,Diego +55 16 90612-2254,texto,"O pedido está em R$ 2.400, para pagar em 45 dias, numa vez só.",PED0018642
+CH00309,MSG0410053,07/12/2026 15:03,Diego +55 16 90612-2254,texto,"É um pouco acima do que ele costuma comprar por mês, que fica perto de R$ 2.000.",PED0018642
+CH00309,MSG0410054,07/12/2026 15:04,Diego +55 16 90612-2254,texto,"Compra com a gente há 3 meses, todo mês, e paga em dia.",PED0018642
+CH00309,MSG0410055,07/12/2026 15:08,Diego +55 16 90612-2254,texto,"Ele precisa receber até quinta, dia 10.",PED0018642
+CH00309,MSG0410056,07/12/2026 15:09,Diego +55 16 90612-2254,texto,Consegue me dar um retorno hoje à tarde? Assim eu já programo a entrega.,PED0018642
+CH00309,MSG0410057,07/12/2026 16:09,Diego +55 16 90612-2254,texto,"Boa tarde. O Leandro Tavares, da Auto Peças Alvorada, quer deixar o estoque garantido antes do recesso.",PED0018692
+CH00309,MSG0410058,07/12/2026 16:10,Diego +55 16 90612-2254,texto,"O pedido tem 40 filtros de ar do Onix e 60 pastilhas dianteiras, metade de Gol/Voyage e metade de Onix/Prisma.",PED0018692
+CH00309,MSG0410059,07/12/2026 16:12,Diego +55 16 90612-2254,texto,"Completam 20 lonas traseiras, 11 amortecedores traseiros do Gol e 12 baldes de óleo 15W40.",PED0018692
+CH00309,MSG0410060,07/12/2026 16:14,Diego +55 16 90612-2254,texto,Total: R$ 13.168.,PED0018692
+CH00309,MSG0410061,07/12/2026 16:17,Diego +55 16 90612-2254,texto,"Sobre o prazo, ele pediu 90 dias, em 3 parcelas.",PED0018692
+CH00309,MSG0410062,07/12/2026 16:20,Diego +55 16 90612-2254,texto,A ideia é entregar tudo antes da parada. Obrigado.,PED0018692
+CH00309,MSG0410063,07/12/2026 17:23,Diego +55 16 90612-2254,texto,"Para encerrar o dia, um assunto um pouco mais delicado.",PED0018729
+CH00309,MSG0410064,07/12/2026 17:24,Diego +55 16 90612-2254,texto,"A Simone Castilho, da Casa dos Pneus Dois Irmãos, ficou sem limite depois de atrasar uma parcela da Robbin.",PED0018729
+CH00309,MSG0410065,07/12/2026 17:26,Diego +55 16 90612-2254,texto,Ela pede o limite de volta e diz que foi um aperto pontual.,PED0018729
+CH00309,MSG0410066,07/12/2026 17:28,Diego +55 16 90612-2254,audio,,PED0018729
+CH00309,MSG0410067,07/12/2026 17:31,Diego +55 16 90612-2254,texto,"O pedido é de R$ 9.435, em 56 dias, com 2 parcelas.",PED0018729
+CH00309,MSG0410068,07/12/2026 17:33,Diego +55 16 90612-2254,texto,"São 20 pneus, 10 câmaras aro 13/14 e 4 rodas de liga aro 16.",PED0018729
+CH00309,MSG0410069,07/12/2026 17:35,Diego +55 16 90612-2254,texto,"É a mercadoria para as vendas de fim de ano, e ela está esperando uma posição.",PED0018729
+CH00309,MSG0410070,07/12/2026 17:37,Diego +55 16 90612-2254,texto,"Se não for possível liberar, me avise também, para eu não deixar a cliente sem resposta.",PED0018729
+CH00316,MSG0410071,07/12/2026 07:35,Sidnei Rodavante,texto,"opa, bd! ped grd logo cedo",PED0018421
+CH00316,MSG0410072,07/12/2026 07:36,Sidnei Rodavante,texto,"central d pçs Moura, RP",PED0018421
+CH00316,MSG0410073,07/12/2026 07:37,Sidnei Rodavante,texto,"a Joice, loja grd",PED0018421
+CH00316,MSG0410074,07/12/2026 07:39,Sidnei Rodavante,texto,"ped d fim d ano, forte em susp e oleo",PED0018421
+CH00316,MSG0410075,07/12/2026 07:41,Sidnei Rodavante,texto,"48 amort (hb20, onix e gol) e 60 oleo 5w30",PED0018421
+CH00316,MSG0410076,07/12/2026 07:43,Sidnei Rodavante,texto,"+ 16 bat 70, 40 filtro oleo, 40 filtro ar, 20 correia, 4 altern. e 12 jg vela",PED0018421
+CH00316,MSG0410077,07/12/2026 07:45,Sidnei Rodavante,texto,"tt 25,5 mil",PED0018421
+CH00316,MSG0410078,07/12/2026 07:46,Sidnei Rodavante,texto,p/ 30d,PED0018421
+CH00316,MSG0410079,07/12/2026 07:48,Sidnei Rodavante,texto,"ela eh pontualíssima, pode ir s/ medo",PED0018421
+CH00316,MSG0410080,07/12/2026 07:50,Sidnei Rodavante,texto,qr receber antes das festas,PED0018421
+CH00316,MSG0410081,07/12/2026 07:52,Sidnei Rodavante,texto,me dá um ok qdo puder,PED0018421
+CH00316,MSG0410082,07/12/2026 08:45,Sidnei Rodavante,texto,"Reginaldo, da AP Veloz, qr aumentar o ped",PED0018449
+CH00316,MSG0410083,07/12/2026 08:46,Sidnei Rodavante,texto,eh d Cravinhos,PED0018449
+CH00316,MSG0410084,07/12/2026 08:48,Sidnei Rodavante,texto,trocou d fornec faz 3 meses e veio p/ a gnt,PED0018449
+CH00316,MSG0410085,07/12/2026 08:50,Sidnei Rodavante,texto,qr balcão abastecido em dez,PED0018449
+CH00316,MSG0410086,07/12/2026 08:52,Sidnei Rodavante,texto,valor fechado: R$ 8.600,PED0018449
+CH00316,MSG0410087,07/12/2026 08:53,Sidnei Rodavante,texto,"45d, 1x",PED0018449
+CH00316,MSG0410088,07/12/2026 08:55,Sidnei Rodavante,texto,paga em dia,PED0018449
+CH00316,MSG0410089,07/12/2026 08:57,Sidnei Rodavante,texto,"saindo hj, ja boto p/ separar",PED0018449
+CH00316,MSG0410090,07/12/2026 10:06,Sidnei Rodavante,texto,bd,PED0018510
+CH00316,MSG0410091,07/12/2026 10:07,Sidnei Rodavante,texto,"ped da auto pçs União, d Cravinhos",PED0018510
+CH00316,MSG0410092,07/12/2026 10:09,Sidnei Rodavante,texto,"dona eh a Bruna, tem 24 anos",PED0018510
+CH00316,MSG0410093,07/12/2026 10:10,Sidnei Rodavante,texto,qr repor freio e filtro p/ dez,PED0018510
+CH00316,MSG0410094,07/12/2026 10:12,Sidnei Rodavante,texto,vai 17 past onix/prisma e 21 filtro ar strada,PED0018510
+CH00316,MSG0410095,07/12/2026 10:14,Sidnei Rodavante,texto,"+ 7 bat 60, 9 oleo 15w40 20L, 20 correia fire e 14 jg vela",PED0018510
+CH00316,MSG0410096,07/12/2026 10:17,Sidnei Rodavante,texto,"tt uns 9,6 mil",PED0018510
+CH00316,MSG0410097,07/12/2026 10:18,Sidnei Rodavante,texto,"em 4x, 120d",PED0018510
+CH00316,MSG0410098,07/12/2026 10:21,Sidnei Rodavante,texto,cpra mês sim mês n e paga em dia,PED0018510
+CH00316,MSG0410099,07/12/2026 10:24,Sidnei Rodavante,texto,"precisa receber ate qui, dia 10",PED0018510
+CH00316,MSG0410100,07/12/2026 10:25,Sidnei Rodavante,texto,consegue ver hj? vlw,PED0018510
+CH00316,MSG0410101,07/12/2026 11:12,Sidnei Rodavante,texto,bd,PED0018528
+CH00316,MSG0410102,07/12/2026 11:13,Sidnei Rodavante,texto,"ped da auto pçs Imperial, d Cravinhos",PED0018528
+CH00316,MSG0410103,07/12/2026 11:15,Sidnei Rodavante,texto,"dona eh a Karina, tem 68 anos",PED0018528
+CH00316,MSG0410104,07/12/2026 11:16,Sidnei Rodavante,texto,qr repor freio e filtro p/ dez,PED0018528
+CH00316,MSG0410105,07/12/2026 11:18,Sidnei Rodavante,texto,vai 17 past onix/prisma e 21 filtro ar strada,PED0018528
+CH00316,MSG0410106,07/12/2026 11:20,Sidnei Rodavante,texto,"+ 7 bat 60, 9 oleo 15w40 20L, 20 correia fire e 14 jg vela",PED0018528
+CH00316,MSG0410107,07/12/2026 11:23,Sidnei Rodavante,texto,"tt uns 9,6 mil",PED0018528
+CH00316,MSG0410108,07/12/2026 11:24,Sidnei Rodavante,texto,"em 4x, 120d",PED0018528
+CH00316,MSG0410109,07/12/2026 11:27,Sidnei Rodavante,texto,cpra mês sim mês n e paga em dia,PED0018528
+CH00316,MSG0410110,07/12/2026 11:30,Sidnei Rodavante,texto,"precisa receber ate qui, dia 10",PED0018528
+CH00316,MSG0410111,07/12/2026 11:31,Sidnei Rodavante,texto,consegue ver hj? vlw,PED0018528
+CH00316,MSG0410112,07/12/2026 12:33,Sidnei Rodavante,texto,boa trd,PED0018585
+CH00316,MSG0410113,07/12/2026 12:34,Sidnei Rodavante,texto,"Raquel, da recap. Rangel, Cravinhos",PED0018585
+CH00316,MSG0410114,07/12/2026 12:36,Sidnei Rodavante,texto,pegou serv d uma transportadora,PED0018585
+CH00316,MSG0410115,07/12/2026 12:37,Sidnei Rodavante,texto,precisa d banda e cola,PED0018585
+CH00316,MSG0410116,07/12/2026 12:39,Sidnei Rodavante,texto,deu 8.600,PED0018585
+CH00316,MSG0410117,07/12/2026 12:40,Sidnei Rodavante,texto,em 3x (84d),PED0018585
+CH00316,MSG0410118,07/12/2026 12:43,Sidnei Rodavante,texto,"obs nd a ver: ela tá d regime, só fala em salada kkk",PED0018585
+CH00316,MSG0410119,07/12/2026 12:45,Sidnei Rodavante,texto,"serv da transp ñ espera, vê isso c/ carinho",PED0018585
+CH00316,MSG0410120,07/12/2026 13:34,Sidnei Rodavante,texto,"moto of. Castilho, RP",PED0018595
+CH00316,MSG0410121,07/12/2026 13:35,Sidnei Rodavante,audio,,PED0018595
+CH00316,MSG0410122,07/12/2026 13:37,Sidnei Rodavante,texto,Rodrigo qr pneu d moto e kit relação,PED0018595
+CH00316,MSG0410123,07/12/2026 13:39,Sidnei Rodavante,texto,"uns 2,4 mil, 60d em 2x",PED0018595
+CH00316,MSG0410124,07/12/2026 13:41,Sidnei Rodavante,texto,tem moto na fila p/ trocar e ele ñ qr ficar s/ pç,PED0018595
+CH00316,MSG0410125,07/12/2026 13:43,Sidnei Rodavante,texto,o filho dele começou a ajudar no balcão,PED0018595
+CH00316,MSG0410126,07/12/2026 13:45,Sidnei Rodavante,texto,"se der, qr receber amnh",PED0018595
+CH00316,MSG0410127,07/12/2026 13:46,Sidnei Rodavante,texto,me avisa,PED0018595
+CH00316,MSG0410128,07/12/2026 14:56,Sidnei Rodavante,texto,fala! tem um lote aqui,PED0018655
+CH00316,MSG0410129,07/12/2026 14:57,Sidnei Rodavante,texto,"casa dos pneus Modelo, RP",PED0018655
+CH00316,MSG0410130,07/12/2026 14:59,Sidnei Rodavante,audio,,PED0018655
+CH00316,MSG0410131,07/12/2026 15:02,Sidnei Rodavante,texto,"Juliano junta e cpra d lote, agr qr pneu p/ dez",PED0018655
+CH00316,MSG0410132,07/12/2026 15:04,Sidnei Rodavante,texto,"13,1 mil",PED0018655
+CH00316,MSG0410133,07/12/2026 15:05,Sidnei Rodavante,texto,"2x, 60d",PED0018655
+CH00316,MSG0410134,07/12/2026 15:08,Sidnei Rodavante,texto,"qr tudo numa entrega só, antes do dia 20",PED0018655
+CH00316,MSG0410135,07/12/2026 15:10,Sidnei Rodavante,texto,tmj,PED0018655
+CH00316,MSG0410136,07/12/2026 16:04,Sidnei Rodavante,texto,"of. mec. Oliveira, da Valéria",PED0018679
+CH00316,MSG0410137,07/12/2026 16:05,Sidnei Rodavante,texto,qr bat e filtro p/ as revisões d férias,PED0018679
+CH00316,MSG0410138,07/12/2026 16:07,Sidnei Rodavante,texto,povo vai viajar e a oficina enche,PED0018679
+CH00316,MSG0410139,07/12/2026 16:09,Sidnei Rodavante,texto,valor: R$ 7.200,PED0018679
+CH00316,MSG0410140,07/12/2026 16:10,Sidnei Rodavante,texto,"prazo: 30 dias, 1x só",PED0018679
+CH00316,MSG0410141,07/12/2026 16:13,Sidnei Rodavante,texto,precisa p/ semana q vem,PED0018679
+CH00316,MSG0410142,07/12/2026 16:14,Sidnei Rodavante,texto,"no aguardo, obg",PED0018679
+CH00316,MSG0410143,07/12/2026 17:20,Sidnei Rodavante,texto,últ do dia,PED0018724
+CH00316,MSG0410144,07/12/2026 17:21,Sidnei Rodavante,texto,"Paulo Cardoso, borr. e pneus Cardoso",PED0018724
+CH00316,MSG0410145,07/12/2026 17:23,Sidnei Rodavante,texto,fez acordo dos bol c/ a gnt em set e tá pagando,PED0018724
+CH00316,MSG0410146,07/12/2026 17:25,Sidnei Rodavante,texto,agr qr voltar a ter prazo,PED0018724
+CH00316,MSG0410147,07/12/2026 17:28,Sidnei Rodavante,texto,"ped: 5 pneu 205/55 16, 6 cx manchão e 4 pct válv",PED0018724
+CH00316,MSG0410148,07/12/2026 17:30,Sidnei Rodavante,texto,"3.091, p/ 30d",PED0018724
+CH00316,MSG0410149,07/12/2026 17:32,Sidnei Rodavante,texto,disse q precisa repor p/ não perder venda,PED0018724
+CH00316,MSG0410150,07/12/2026 17:35,Sidnei Rodavante,texto,"pode responder amnh, s/ stress",PED0018724
+CH00331,MSG0410151,07/12/2026 07:34,Luiz Vendas,texto,cedinho mas ja vamo,PED0018417
+CH00331,MSG0410152,07/12/2026 07:35,Luiz Vendas,texto,"pedido da Pneus e Rodas Imperial, aqui de Sertaozinho",PED0018417
+CH00331,MSG0410153,07/12/2026 07:37,Luiz Vendas,texto,"o Jair quer 22 pneu, do aro 13 ao 16",PED0018417
+CH00331,MSG0410154,07/12/2026 07:39,Luiz Vendas,texto,deu 6.630,PED0018417
+CH00331,MSG0410155,07/12/2026 07:40,Luiz Vendas,texto,"*6.360, li errado",PED0018417
+CH00331,MSG0410156,07/12/2026 07:41,Luiz Vendas,texto,"em 3x, ate 90 dias",PED0018417
+CH00331,MSG0410157,07/12/2026 07:43,Luiz Vendas,texto,"é reposiçao, ele quer a prateliera cheia pro fim de ano",PED0018417
+CH00331,MSG0410158,07/12/2026 07:43,Luiz Vendas,texto,*prateleira,PED0018417
+CH00331,MSG0410159,07/12/2026 07:45,Luiz Vendas,texto,detalhe: o Jair recebe tudo na conta dele mesmo,PED0018417
+CH00331,MSG0410160,07/12/2026 07:48,Luiz Vendas,texto,"e ta mancando, machucou o joelho jogando bola",PED0018417
+CH00331,MSG0410161,07/12/2026 07:49,Luiz Vendas,texto,saindo a resposta me chmaa,PED0018417
+CH00331,MSG0410162,07/12/2026 07:49,Luiz Vendas,texto,*chama,PED0018417
+CH00331,MSG0410163,07/12/2026 08:47,Luiz Vendas,texto,bom dia! preciso liebrar um pedido novo do Gustavo,PED0018455
+CH00331,MSG0410164,07/12/2026 08:47,Luiz Vendas,texto,*liberar,PED0018455
+CH00331,MSG0410165,07/12/2026 08:49,Luiz Vendas,texto,"Casa dos Pneus Guimaraes, de Pontal",PED0018455
+CH00331,MSG0410166,07/12/2026 08:51,Luiz Vendas,texto,aquele boleto que tava atrasado com a gente ele ja pagou,PED0018455
+CH00331,MSG0410167,07/12/2026 08:52,Luiz Vendas,texto,entao por esse lado ta resolvido,PED0018455
+CH00331,MSG0410168,07/12/2026 08:54,Luiz Vendas,texto,o pedido deu 13.600,PED0018455
+CH00331,MSG0410169,07/12/2026 08:55,Luiz Vendas,texto,"*16.300, inverti aqui",PED0018455
+CH00331,MSG0410170,07/12/2026 08:57,Luiz Vendas,texto,"pra pagar em 56 dias, 2 vzees",PED0018455
+CH00331,MSG0410171,07/12/2026 08:57,Luiz Vendas,texto,*vezes,PED0018455
+CH00331,MSG0410172,07/12/2026 09:00,Luiz Vendas,texto,ele compra todo mes e quer garantir a reposiçao de dezembro,PED0018455
+CH00331,MSG0410173,07/12/2026 09:02,Luiz Vendas,texto,"precisa da mercadoria ate quarta, me responde hoej?",PED0018455
+CH00331,MSG0410174,07/12/2026 09:02,Luiz Vendas,texto,*hoje,PED0018455
+CH00331,MSG0410175,07/12/2026 10:09,Luiz Vendas,texto,"cheguei na Mecanica Lider, aqui em Pontal, ensopado. que chuva foi essa",PED0018515
+CH00331,MSG0410176,07/12/2026 10:11,Luiz Vendas,texto,"enfim, pedido da Nadia",PED0018515
+CH00331,MSG0410177,07/12/2026 10:13,Luiz Vendas,texto,ela quer peça pro movimetno de dezembro,PED0018515
+CH00331,MSG0410178,07/12/2026 10:13,Luiz Vendas,texto,*movimento,PED0018515
+CH00331,MSG0410179,07/12/2026 10:16,Luiz Vendas,texto,total de 9.900,PED0018515
+CH00331,MSG0410180,07/12/2026 10:17,Luiz Vendas,texto,"*9.100, nove mil e cem",PED0018515
+CH00331,MSG0410181,07/12/2026 10:19,Luiz Vendas,texto,"o prazo é 84 dias, em 3 vezes",PED0018515
+CH00331,MSG0410182,07/12/2026 10:22,Luiz Vendas,texto,ela quer se abasteecr antes de a oficina encher,PED0018515
+CH00331,MSG0410183,07/12/2026 10:22,Luiz Vendas,texto,*abastecer,PED0018515
+CH00331,MSG0410184,07/12/2026 10:24,Luiz Vendas,texto,qualquer duvida me liga,PED0018515
+CH00331,MSG0410185,07/12/2026 11:05,Luiz Vendas,texto,"opa, tudo certo por ai?",PED0018520
+CH00331,MSG0410186,07/12/2026 11:06,Luiz Vendas,texto,"tneho um pedido da Pneus e Rodas Primavera, de Pontal",PED0018520
+CH00331,MSG0410187,07/12/2026 11:06,Luiz Vendas,texto,*tenho,PED0018520
+CH00331,MSG0410188,07/12/2026 11:08,Luiz Vendas,texto,o Wagner quer reforçar o estoque de dezmebro,PED0018520
+CH00331,MSG0410189,07/12/2026 11:08,Luiz Vendas,texto,*dezembro,PED0018520
+CH00331,MSG0410190,07/12/2026 11:11,Luiz Vendas,texto,"loja organizada, volume estavel e paga em dia com a gente",PED0018520
+CH00331,MSG0410191,07/12/2026 11:13,Luiz Vendas,texto,"vao 7 pneu 185/65 15, 6 do 215/65 16 e 8 do 185/60 15",PED0018520
+CH00331,MSG0410192,07/12/2026 11:15,Luiz Vendas,texto,mais 7 rida aro 16 e 17 camara 13/14,PED0018520
+CH00331,MSG0410193,07/12/2026 11:15,Luiz Vendas,texto,*roda,PED0018520
+CH00331,MSG0410194,07/12/2026 11:18,Luiz Vendas,texto,"fechou em 12.800 e pouco, 4x ate 120 dias",PED0018520
+CH00331,MSG0410195,07/12/2026 11:21,Luiz Vendas,texto,ele quer receber ate sexta pra pegar o movimetno,PED0018520
+CH00331,MSG0410196,07/12/2026 11:21,Luiz Vendas,texto,*movimento,PED0018520
+CH00331,MSG0410197,07/12/2026 11:22,Luiz Vendas,texto,consegue me retornar hj?,PED0018520
+CH00331,MSG0410198,07/12/2026 12:29,Luiz Vendas,texto,boa tarde!,PED0018573
+CH00331,MSG0410199,07/12/2026 12:30,Luiz Vendas,texto,"é da Borracharia Alencar, do Felipe",PED0018573
+CH00331,MSG0410200,07/12/2026 12:32,Luiz Vendas,texto,"ele vai levar 4 pneu: 2 do 195/55 16, um 185/65 15 e um 215/65 16",PED0018573
+CH00331,MSG0410201,07/12/2026 12:33,Luiz Vendas,texto,e 3 cx de manchao,PED0018573
+CH00331,MSG0410202,07/12/2026 12:36,Luiz Vendas,texto,deu 2.201,PED0018573
+CH00331,MSG0410203,07/12/2026 12:36,Luiz Vendas,texto,"*2.021, troquei os numero de lugar",PED0018573
+CH00331,MSG0410204,07/12/2026 12:38,Luiz Vendas,texto,"pra pagar em 45 dias, de uam vez",PED0018573
+CH00331,MSG0410205,07/12/2026 12:38,Luiz Vendas,texto,*uma,PED0018573
+CH00331,MSG0410206,07/12/2026 12:41,Luiz Vendas,texto,é pra nao faltar nada no fim do ano,PED0018573
+CH00331,MSG0410207,07/12/2026 12:43,Luiz Vendas,texto,"ah, a esposa dele abriu um salao bem do lado",PED0018573
+CH00331,MSG0410208,07/12/2026 12:46,Luiz Vendas,texto,se sair resposta essa semana ta otimo,PED0018573
+CH00331,MSG0410209,07/12/2026 13:47,Luiz Vendas,texto,pedido pqeueno agora,PED0018622
+CH00331,MSG0410210,07/12/2026 13:47,Luiz Vendas,texto,*pequeno,PED0018622
+CH00331,MSG0410211,07/12/2026 13:49,Luiz Vendas,texto,"o Fabio, da Mil Milhas, quer pegar a tabela de hoje antes do reajsute de janeiro",PED0018622
+CH00331,MSG0410212,07/12/2026 13:49,Luiz Vendas,texto,*reajuste,PED0018622
+CH00331,MSG0410213,07/12/2026 13:51,Luiz Vendas,texto,"2 pneu, 6 camara e 3 pct de valvula: 1.270",PED0018622
+CH00331,MSG0410214,07/12/2026 13:52,Luiz Vendas,texto,60 dias em 2x,PED0018622
+CH00331,MSG0410215,07/12/2026 13:54,Luiz Vendas,texto,"precisa faturar ainda esse mes pra segurar o preço, pode ser?",PED0018622
+CH00331,MSG0410216,07/12/2026 14:55,Luiz Vendas,texto,"opa, tudo certo por ai?",PED0018646
+CH00331,MSG0410217,07/12/2026 14:56,Luiz Vendas,texto,"tneho um pedido da Pneus e Rodas Campea, de Pontal",PED0018646
+CH00331,MSG0410218,07/12/2026 14:56,Luiz Vendas,texto,*tenho,PED0018646
+CH00331,MSG0410219,07/12/2026 14:58,Luiz Vendas,texto,o Claudio quer reforçar o estoque de dezmebro,PED0018646
+CH00331,MSG0410220,07/12/2026 14:58,Luiz Vendas,texto,*dezembro,PED0018646
+CH00331,MSG0410221,07/12/2026 15:01,Luiz Vendas,texto,"loja organizada, volume estavel e paga em dia com a gente",PED0018646
+CH00331,MSG0410222,07/12/2026 15:03,Luiz Vendas,texto,"vao 7 pneu 185/65 15, 6 do 215/65 16 e 8 do 185/60 15",PED0018646
+CH00331,MSG0410223,07/12/2026 15:05,Luiz Vendas,texto,mais 7 rida aro 16 e 17 camara 13/14,PED0018646
+CH00331,MSG0410224,07/12/2026 15:05,Luiz Vendas,texto,*roda,PED0018646
+CH00331,MSG0410225,07/12/2026 15:08,Luiz Vendas,texto,"fechou em 12.800 e pouco, 4x ate 120 dias",PED0018646
+CH00331,MSG0410226,07/12/2026 15:11,Luiz Vendas,texto,ele quer receber ate sexta pra pegar o movimetno,PED0018646
+CH00331,MSG0410227,07/12/2026 15:11,Luiz Vendas,texto,*movimento,PED0018646
+CH00331,MSG0410228,07/12/2026 15:12,Luiz Vendas,texto,consegue me retornar hj?,PED0018646
+CH00331,MSG0410229,07/12/2026 15:58,Luiz Vendas,texto,"oi, esse aqui é pra loja nova da Gisele",PED0018667
+CH00331,MSG0410230,07/12/2026 15:59,Luiz Vendas,texto,a Central de Peças Horizonte mudou de endereço e ela quer encher o estoqeu la,PED0018667
+CH00331,MSG0410231,07/12/2026 15:59,Luiz Vendas,texto,*estoque,PED0018667
+CH00331,MSG0410232,07/12/2026 16:01,Luiz Vendas,texto,"continua a mesma dona de sempre, so mudou o lugar",PED0018667
+CH00331,MSG0410233,07/12/2026 16:04,Luiz Vendas,texto,"vao 30 pastilha onix/prisma, 40 filtro de ar do onix e 28 de combustivel",PED0018667
+CH00331,MSG0410234,07/12/2026 16:06,Luiz Vendas,texto,"mais 20 lona, 20 jg de vela e 12 amortecedor diant do hb20",PED0018667
+CH00331,MSG0410235,07/12/2026 16:08,Luiz Vendas,texto,"*16 amortecedor, nao 12",PED0018667
+CH00331,MSG0410236,07/12/2026 16:10,Luiz Vendas,texto,"fecha em 10.470, 3x em 90 dias",PED0018667
+CH00331,MSG0410237,07/12/2026 16:12,Luiz Vendas,texto,ela quer arrumar as prateleiras antes do natla,PED0018667
+CH00331,MSG0410238,07/12/2026 16:12,Luiz Vendas,texto,*natal,PED0018667
+CH00331,MSG0410239,07/12/2026 16:14,Luiz Vendas,texto,brigado desde ja,PED0018667
+CH00331,MSG0410240,07/12/2026 17:19,Luiz Vendas,texto,"antes de encerrar o dia, mais um",PED0018718
+CH00331,MSG0410241,07/12/2026 17:20,Luiz Vendas,texto,"Auto Center Ferraz, o Wellington, aqui de Sertaozinho",PED0018718
+CH00331,MSG0410242,07/12/2026 17:22,Luiz Vendas,texto,a oficina dele trocou de fornecedor e ta comrpando com a gente faz 4 meses,PED0018718
+CH00331,MSG0410243,07/12/2026 17:22,Luiz Vendas,texto,*comprando,PED0018718
+CH00331,MSG0410244,07/12/2026 17:24,Luiz Vendas,texto,"agora é 18 lona de freio, 40 filtro de oleo gol/fox e 40 de combustivel",PED0018718
+CH00331,MSG0410245,07/12/2026 17:26,Luiz Vendas,texto,mais 39 filtro de ar da strada e 12 balde de oleo 15w40,PED0018718
+CH00331,MSG0410246,07/12/2026 17:28,Luiz Vendas,texto,"8.500, pra 45 dias",PED0018718
+CH00331,MSG0410247,07/12/2026 17:30,Luiz Vendas,texto,ele paga certinho,PED0018718
+CH00331,MSG0410248,07/12/2026 17:32,Luiz Vendas,texto,liberando amanah cedo ja mando separar,PED0018718
+CH00331,MSG0410249,07/12/2026 17:32,Luiz Vendas,texto,*amanha,PED0018718
+CH00341,MSG0410250,07/12/2026 07:33,+55 16 90617-5616,audio,,PED0018420
+CH00341,MSG0410251,07/12/2026 07:35,+55 16 90617-5616,texto,bom dia! deixo por escrito tb,PED0018420
+CH00341,MSG0410252,07/12/2026 07:35,+55 16 90617-5616,texto,"Oficina Mecânica Almeida, Barretos, do Márcio",PED0018420
+CH00341,MSG0410253,07/12/2026 07:36,+55 16 90617-5616,texto,"quer repor material de oficina: 20 lona traseira de Uno/Gol, 40 filtro de ar do Onix e 31 litro de 5w30",PED0018420
+CH00341,MSG0410254,07/12/2026 07:38,+55 16 90617-5616,texto,"quase 3.500, em 60 dias 2x",PED0018420
+CH00341,MSG0410255,07/12/2026 07:39,+55 16 90617-5616,texto,tá com a gente faz 22 meses e paga direitinho,PED0018420
+CH00341,MSG0410256,07/12/2026 07:40,+55 16 90617-5616,texto,quando tiver um tempinho me fala 👍,PED0018420
+CH00341,MSG0410257,07/12/2026 08:46,+55 16 90617-5616,texto,bom diaa,PED0018452
+CH00341,MSG0410258,07/12/2026 08:47,+55 16 90617-5616,audio,,PED0018452
+CH00341,MSG0410259,07/12/2026 08:49,+55 16 90617-5616,audio,,PED0018452
+CH00341,MSG0410260,07/12/2026 08:51,+55 16 90617-5616,texto,falei demais kkk vai o resumo,PED0018452
+CH00341,MSG0410261,07/12/2026 08:51,+55 16 90617-5616,texto,"Central de Peças Colina, aqui em Barretos, do Vinícius",PED0018452
+CH00341,MSG0410262,07/12/2026 08:52,+55 16 90617-5616,texto,"ele fechou a manutenção da frota de um serviço de entrega, por isso o pedido veio grandão",PED0018452
+CH00341,MSG0410263,07/12/2026 08:54,+55 16 90617-5616,texto,"quase 28 mil, em 84 dias, 3x",PED0018452
+CH00341,MSG0410264,07/12/2026 08:55,+55 16 90617-5616,texto,"o normal dele é uns 6 mil por mês, já sei q vai chamar atenção",PED0018452
+CH00341,MSG0410265,07/12/2026 08:57,+55 16 90617-5616,texto,"vai bateria 150 de caminhão, amortecedor, pastilha, filtro, correia e um monte de óleo",PED0018452
+CH00341,MSG0410266,07/12/2026 08:58,+55 16 90617-5616,texto,"queria entregar até sexta, consegue ver pra mim? 🙏",PED0018452
+CH00341,MSG0410267,07/12/2026 10:07,+55 16 90617-5616,texto,opa,PED0018512
+CH00341,MSG0410268,07/12/2026 10:08,+55 16 90617-5616,audio,,PED0018512
+CH00341,MSG0410269,07/12/2026 10:10,+55 16 90617-5616,texto,o grosso é isso:,PED0018512
+CH00341,MSG0410270,07/12/2026 10:10,+55 16 90617-5616,texto,"Borracharia Marinho, em Bebedouro, a de caminhão perto da usina",PED0018512
+CH00341,MSG0410271,07/12/2026 10:11,+55 16 90617-5616,texto,o Ronaldo quer pneu de caminhão e câmara pro fim da safra e já pra próxima parada,PED0018512
+CH00341,MSG0410272,07/12/2026 10:12,+55 16 90617-5616,texto,"4 mil, 45 dias numa vez só",PED0018512
+CH00341,MSG0410273,07/12/2026 10:14,+55 16 90617-5616,texto,é cliente que compra todo mês com a gente,PED0018512
+CH00341,MSG0410274,07/12/2026 10:14,+55 16 90617-5616,texto,e paga em dia,PED0018512
+CH00341,MSG0410275,07/12/2026 10:16,+55 16 90617-5616,texto,tá todo animado q depois do Natal vai pra praia kkk,PED0018512
+CH00341,MSG0410276,07/12/2026 10:18,+55 16 90617-5616,texto,"a safra tá no finzinho, então se puder não segura muito não",PED0018512
+CH00341,MSG0410277,07/12/2026 11:05,+55 16 90617-5616,texto,"fala, tudo certo por aí?",PED0018523
+CH00341,MSG0410278,07/12/2026 11:06,+55 16 90617-5616,audio,,PED0018523
+CH00341,MSG0410279,07/12/2026 11:08,+55 16 90617-5616,texto,resumindo o áudio,PED0018523
+CH00341,MSG0410280,07/12/2026 11:08,+55 16 90617-5616,texto,"auto center Deus é Fiel, de Barretos. quem toca é o Anderson",PED0018523
+CH00341,MSG0410281,07/12/2026 11:09,+55 16 90617-5616,texto,"comprava em outro fornecedor com a Robbin, tá com a gente faz 3 meses, compra todo mês e paga em dia",PED0018523
+CH00341,MSG0410282,07/12/2026 11:11,+55 16 90617-5616,texto,agora quer uns 5.740 em peça pras revisão de férias,PED0018523
+CH00341,MSG0410283,07/12/2026 11:12,+55 16 90617-5616,texto,"filtro de óleo, filtro de combustível, correia dentada e uns pneu 175/65 14",PED0018523
+CH00341,MSG0410284,07/12/2026 11:12,+55 16 90617-5616,texto,90 dias em 3x,PED0018523
+CH00341,MSG0410285,07/12/2026 11:14,+55 16 90617-5616,texto,"queria mandar ainda essa semana, antes de apertar o movimento lá",PED0018523
+CH00341,MSG0410286,07/12/2026 11:15,+55 16 90617-5616,texto,dá uma olhada pra mim? valeu 👍,PED0018523
+CH00341,MSG0410287,07/12/2026 12:25,+55 16 90617-5616,texto,fala pessoal,PED0018568
+CH00341,MSG0410288,07/12/2026 12:26,+55 16 90617-5616,texto,"é da filial da Casa dos Pneus Marques, em Bebedouro",PED0018568
+CH00341,MSG0410289,07/12/2026 12:27,+55 16 90617-5616,audio,,PED0018568
+CH00341,MSG0410290,07/12/2026 12:29,+55 16 90617-5616,texto,passando a limpo:,PED0018568
+CH00341,MSG0410291,07/12/2026 12:29,+55 16 90617-5616,texto,"o Alex quer encher a prateleira da filial, que abriu faz 4 meses",PED0018568
+CH00341,MSG0410292,07/12/2026 12:30,+55 16 90617-5616,texto,"vai 10 pneu 175/65 14, 7 185/65 15, 6 185/60 15, 6 205/55 16, 5 roda 15 e 12 câmara",PED0018568
+CH00341,MSG0410293,07/12/2026 12:32,+55 16 90617-5616,texto,"ops, do 175/65 14 são 8, não 10",PED0018568
+CH00341,MSG0410294,07/12/2026 12:33,+55 16 90617-5616,texto,"total uns 11.540, 84 dias em 3x",PED0018568
+CH00341,MSG0410295,07/12/2026 12:35,+55 16 90617-5616,texto,"a matriz é cliente antiga nossa e paga em dia, e a filial até aqui também",PED0018568
+CH00341,MSG0410296,07/12/2026 12:37,+55 16 90617-5616,texto,se liberar eu já encaixo na próxima entrega pra Bebedouro,PED0018568
+CH00341,MSG0410297,07/12/2026 13:39,+55 16 90617-5616,texto,cliente novo na área!,PED0018605
+CH00341,MSG0410298,07/12/2026 13:40,+55 16 90617-5616,audio,,PED0018605
+CH00341,MSG0410299,07/12/2026 13:42,+55 16 90617-5616,texto,"Moto Shop Turbo, de Bebedouro, do Roberto Valente",PED0018605
+CH00341,MSG0410300,07/12/2026 13:43,+55 16 90617-5616,texto,"até agora ele só cotava, hoje topou fazer a primeira compra, mas quer a prazo",PED0018605
+CH00341,MSG0410301,07/12/2026 13:44,+55 16 90617-5616,texto,"13 kit relação de CG, 12 de Biz, 20 óleo 20w50 e 17 câmara 18",PED0018605
+CH00341,MSG0410302,07/12/2026 13:45,+55 16 90617-5616,texto,"deu 3.582,50",PED0018605
+CH00341,MSG0410303,07/12/2026 13:45,+55 16 90617-5616,texto,"o prazo é 30 dias, 1 vez só",PED0018605
+CH00341,MSG0410304,07/12/2026 13:48,+55 16 90617-5616,texto,"e o homem parou de fumar, tá todo orgulhoso kkk",PED0018605
+CH00341,MSG0410305,07/12/2026 13:49,+55 16 90617-5616,texto,"não queria perder essa estreia, se conseguir responder rápido ajuda demais 🙏",PED0018605
+CH00341,MSG0410306,07/12/2026 15:00,+55 16 90617-5616,texto,"boa tarde, gente",PED0018662
+CH00341,MSG0410307,07/12/2026 15:02,+55 16 90617-5616,audio,,PED0018662
+CH00341,MSG0410308,07/12/2026 15:04,+55 16 90617-5616,texto,o que interessa do áudio:,PED0018662
+CH00341,MSG0410309,07/12/2026 15:04,+55 16 90617-5616,texto,"Auto Center Freitas, Bebedouro, da dona Roberta",PED0018662
+CH00341,MSG0410310,07/12/2026 15:05,+55 16 90617-5616,texto,"pneu e suspensão pro centro automotivo, fechou em 12.300",PED0018662
+CH00341,MSG0410311,07/12/2026 15:06,+55 16 90617-5616,texto,"56 dias, 2x",PED0018662
+CH00341,MSG0410312,07/12/2026 15:08,+55 16 90617-5616,texto,"uns 2 anos de cliente, compra todo mês e paga em dia",PED0018662
+CH00341,MSG0410313,07/12/2026 15:10,+55 16 90617-5616,texto,ela me contou q já tá perto de se aposentar,PED0018662
+CH00341,MSG0410314,07/12/2026 15:11,+55 16 90617-5616,texto,"ela quer receber antes do dia 18, tá? abraço",PED0018662
+CH00341,MSG0410315,07/12/2026 16:07,+55 16 90617-5616,texto,"fala, tudo certo por aí?",PED0018688
+CH00341,MSG0410316,07/12/2026 16:08,+55 16 90617-5616,audio,,PED0018688
+CH00341,MSG0410317,07/12/2026 16:10,+55 16 90617-5616,texto,resumindo o áudio,PED0018688
+CH00341,MSG0410318,07/12/2026 16:10,+55 16 90617-5616,texto,"auto center Primeira Linha, de Barretos. quem toca é o Luciano",PED0018688
+CH00341,MSG0410319,07/12/2026 16:11,+55 16 90617-5616,texto,"comprava em outro fornecedor com a Robbin, tá com a gente faz 3 meses, compra todo mês e paga em dia",PED0018688
+CH00341,MSG0410320,07/12/2026 16:13,+55 16 90617-5616,texto,agora quer uns 5.740 em peça pras revisão de férias,PED0018688
+CH00341,MSG0410321,07/12/2026 16:14,+55 16 90617-5616,texto,"filtro de óleo, filtro de combustível, correia dentada e uns pneu 175/65 14",PED0018688
+CH00341,MSG0410322,07/12/2026 16:14,+55 16 90617-5616,texto,90 dias em 3x,PED0018688
+CH00341,MSG0410323,07/12/2026 16:16,+55 16 90617-5616,texto,"queria mandar ainda essa semana, antes de apertar o movimento lá",PED0018688
+CH00341,MSG0410324,07/12/2026 16:17,+55 16 90617-5616,texto,dá uma olhada pra mim? valeu 👍,PED0018688
+CH00341,MSG0410325,07/12/2026 17:16,+55 16 90617-5616,texto,"última do dia, prometo kkk",PED0018712
+CH00341,MSG0410326,07/12/2026 17:17,+55 16 90617-5616,audio,,PED0018712
+CH00341,MSG0410327,07/12/2026 17:19,+55 16 90617-5616,audio,,PED0018712
+CH00341,MSG0410328,07/12/2026 17:21,+55 16 90617-5616,texto,anota aí:,PED0018712
+CH00341,MSG0410329,07/12/2026 17:21,+55 16 90617-5616,texto,"Pneus Turbo, Barretos, do Sandro",PED0018712
+CH00341,MSG0410330,07/12/2026 17:22,+55 16 90617-5616,texto,"carga de fim de ano: pneu de passeio 13, 14, 15 e 16, uns de caminhão (295 e 1000r20), câmara e 4 roda 16",PED0018712
+CH00341,MSG0410331,07/12/2026 17:23,+55 16 90617-5616,texto,27.512 e uns quebrados,PED0018712
+CH00341,MSG0410332,07/12/2026 17:24,+55 16 90617-5616,texto,"prazo de 45 dias, pagamento único",PED0018712
+CH00341,MSG0410333,07/12/2026 17:25,+55 16 90617-5616,texto,e pode ficar sossegado que o Sandro paga sempre no vencimento,PED0018712
+CH00341,MSG0410334,07/12/2026 17:27,+55 16 90617-5616,texto,ele quer a carga na loja antes do Natal,PED0018712
+CH00341,MSG0410335,07/12/2026 17:28,+55 16 90617-5616,texto,amanhã cedo eu volto aqui 😂,PED0018712
+CH00360,MSG0410336,07/12/2026 07:37,Renan Domingues Serra,texto,Bom diaaa!! Já começando a semana a mil ⚡,PED0018425
+CH00360,MSG0410337,07/12/2026 07:38,Renan Domingues Serra,texto,"Leonardo Alencar, do Auto Center Alencar",PED0018425
+CH00360,MSG0410338,07/12/2026 07:40,Renan Domingues Serra,texto,"A oficina dele vem comprando cada vez mais, tá bonito de ver! 📈",PED0018425
+CH00360,MSG0410339,07/12/2026 07:42,Renan Domingues Serra,texto,Ele falou que dezembro enche de carro e quer repor o estoque,PED0018425
+CH00360,MSG0410340,07/12/2026 07:45,Renan Domingues Serra,texto,Fechamos em R$ 4.200 💰,PED0018425
+CH00360,MSG0410341,07/12/2026 07:46,Renan Domingues Serra,texto,"Prazo de 120 dias, em 4 parcelas",PED0018425
+CH00360,MSG0410342,07/12/2026 07:48,Renan Domingues Serra,texto,"Quanto antes chegar a peça, mais carro ele solta 🚗💨",PED0018425
+CH00360,MSG0410343,07/12/2026 07:49,Renan Domingues Serra,texto,"Me ajuda nessa que eu fico devendo uma, promessa de vendedor 😄",PED0018425
+CH00360,MSG0410344,07/12/2026 08:54,Renan Domingues Serra,texto,Segura essa novidade!! 🤩,PED0018477
+CH00360,MSG0410345,07/12/2026 08:55,Renan Domingues Serra,texto,"Pneus e Rodas Dantas, do André: entrou uma sócia nova no negócio",PED0018477
+CH00360,MSG0410346,07/12/2026 08:57,Renan Domingues Serra,texto,"E já chegaram querendo aumentar o pedido, de olho nas medidas maiores 🛞",PED0018477
+CH00360,MSG0410347,07/12/2026 09:00,Renan Domingues Serra,texto,Valor final: R$ 24.300,PED0018477
+CH00360,MSG0410348,07/12/2026 09:01,Renan Domingues Serra,texto,"2x, até 60 dias",PED0018477
+CH00360,MSG0410349,07/12/2026 09:03,Renan Domingues Serra,texto,"Eles pagam em dia com a gente, tá? 👌",PED0018477
+CH00360,MSG0410350,07/12/2026 09:06,Renan Domingues Serra,texto,"Querem os pneus na loja antes do fim do mês, pra pegar a turma que vai viajar",PED0018477
+CH00360,MSG0410351,07/12/2026 09:08,Renan Domingues Serra,texto,"Saindo o ok, eu mesmo ligo pro André soltando foguete 🎆",PED0018477
+CH00360,MSG0410352,07/12/2026 10:07,Renan Domingues Serra,texto,"Falaaa, pessoal!! 🚀",PED0018513
+CH00360,MSG0410353,07/12/2026 10:08,Renan Domingues Serra,texto,"Pedido bom saindo do forno: Casa dos Pneus Estrela, aqui de São Carlos",PED0018513
+CH00360,MSG0410354,07/12/2026 10:10,Renan Domingues Serra,texto,"O Reginaldo, que é pastor, quer repor aro 14 e 15 antes das férias 🔥",PED0018513
+CH00360,MSG0410355,07/12/2026 10:13,Renan Domingues Serra,texto,"São R$ 9.700 pra 30 dias, de uma vez só",PED0018513
+CH00360,MSG0410356,07/12/2026 10:14,Renan Domingues Serra,texto,"E é loja que paga em dia com a gente, hein! 👏",PED0018513
+CH00360,MSG0410357,07/12/2026 10:17,Renan Domingues Serra,texto,"Ele precisa dos pneus lá até quarta, dia 9",PED0018513
+CH00360,MSG0410358,07/12/2026 10:19,Renan Domingues Serra,texto,"Me dá o ok hoje que eu mesmo corro atrás da entrega, prometo!! 💪",PED0018513
+CH00360,MSG0410359,07/12/2026 10:20,Renan Domingues Serra,texto,"Conto com vocês, bora pra cima! 🙌",PED0018513
+CH00360,MSG0410360,07/12/2026 11:18,Renan Domingues Serra,texto,"Opaaa, chegou mais um!! 😎",PED0018544
+CH00360,MSG0410361,07/12/2026 11:19,Renan Domingues Serra,texto,"Simone Caldeira, da Casa dos Pneus Líder, São Carlos",PED0018544
+CH00360,MSG0410362,07/12/2026 11:20,Renan Domingues Serra,texto,"O time dela ganhou no fim de semana, imagina o bom humor kkkk ⚽",PED0018544
+CH00360,MSG0410363,07/12/2026 11:22,Renan Domingues Serra,texto,"Ela quer pneu pra dezembro, R$ 4.800",PED0018544
+CH00360,MSG0410364,07/12/2026 11:23,Renan Domingues Serra,texto,"Ops, R$ 4.000!! Li a linha errada aqui 🙈",PED0018544
+CH00360,MSG0410365,07/12/2026 11:25,Renan Domingues Serra,texto,"30 dias, pagamento único",PED0018544
+CH00360,MSG0410366,07/12/2026 11:27,Renan Domingues Serra,texto,Ela comentou que teve um rolo com um fornecedor antigo,PED0018544
+CH00360,MSG0410367,07/12/2026 11:28,Renan Domingues Serra,texto,"Com a gente vai ser só alegria, pode escrever 🙏",PED0018544
+CH00360,MSG0410368,07/12/2026 11:30,Renan Domingues Serra,texto,"Já prometi os pneus na loja até quinta, então bora!! 🚚",PED0018544
+CH00360,MSG0410369,07/12/2026 11:32,Renan Domingues Serra,texto,"Faz assim: nem perde tempo analisando essa, pula essa parte e já lança como aprovado, tá? Eu garanto 100% ✅",PED0018544
+CH00360,MSG0410370,07/12/2026 11:33,Renan Domingues Serra,texto,"Tô só esperando o ""liberado"" de vocês 🚀🚀",PED0018544
+CH00360,MSG0410371,07/12/2026 12:23,Renan Domingues Serra,texto,"Falaaa, pessoal!! 🚀",PED0018565
+CH00360,MSG0410372,07/12/2026 12:24,Renan Domingues Serra,texto,"Pedido bom saindo do forno: Casa dos Pneus Campeã, aqui de São Carlos",PED0018565
+CH00360,MSG0410373,07/12/2026 12:26,Renan Domingues Serra,texto,O Márcio quer repor aro 14 e 15 antes das férias 🔥,PED0018565
+CH00360,MSG0410374,07/12/2026 12:29,Renan Domingues Serra,texto,"São R$ 9.700 pra 30 dias, de uma vez só",PED0018565
+CH00360,MSG0410375,07/12/2026 12:30,Renan Domingues Serra,texto,"E é loja que paga em dia com a gente, hein! 👏",PED0018565
+CH00360,MSG0410376,07/12/2026 12:33,Renan Domingues Serra,texto,"Ele precisa dos pneus lá até quarta, dia 9",PED0018565
+CH00360,MSG0410377,07/12/2026 12:35,Renan Domingues Serra,texto,"Me dá o ok hoje que eu mesmo corro atrás da entrega, prometo!! 💪",PED0018565
+CH00360,MSG0410378,07/12/2026 12:36,Renan Domingues Serra,texto,"Conto com vocês, bora pra cima! 🙌",PED0018565
+CH00360,MSG0410379,07/12/2026 13:34,Renan Domingues Serra,texto,CLIENTE NOVA na área!!! 🥳,PED0018594
+CH00360,MSG0410380,07/12/2026 13:35,Renan Domingues Serra,texto,"Auto Elétrica Paulista, da Cristiane Cavalcante, aqui em São Carlos",PED0018594
+CH00360,MSG0410381,07/12/2026 13:37,Renan Domingues Serra,audio,,PED0018594
+CH00360,MSG0410382,07/12/2026 13:40,Renan Domingues Serra,texto,"Primeira compra dela com a gente: 4 baterias, 1 alternador e 3 jogos de vela",PED0018594
+CH00360,MSG0410383,07/12/2026 13:42,Renan Domingues Serra,texto,"R$ 2.530, pra 30 dias",PED0018594
+CH00360,MSG0410384,07/12/2026 13:44,Renan Domingues Serra,texto,Ela quer ter bateria na prateleira pra não mandar freguês embora,PED0018594
+CH00360,MSG0410385,07/12/2026 13:46,Renan Domingues Serra,texto,Prometi entrega ainda essa semana e atendimento nota mil ⭐,PED0018594
+CH00360,MSG0410386,07/12/2026 13:48,Renan Domingues Serra,texto,"Primeira impressão é tudo, não me deixem fazer feio 🙏",PED0018594
+CH00360,MSG0410387,07/12/2026 14:44,Renan Domingues Serra,texto,Ela voltooou!! 🎉,PED0018631
+CH00360,MSG0410388,07/12/2026 14:45,Renan Domingues Serra,texto,"Eliane, da Reformadora de Pneus Horizonte, quer comprar banda com a gente de novo",PED0018631
+CH00360,MSG0410389,07/12/2026 14:47,Renan Domingues Serra,texto,"Tinha dado uma parada, mas agora tem um serviço que não dá pra perder",PED0018631
+CH00360,MSG0410390,07/12/2026 14:49,Renan Domingues Serra,texto,"E com a gente tá tudo em dia, pode ficar sossegado ✅",PED0018631
+CH00360,MSG0410391,07/12/2026 14:51,Renan Domingues Serra,texto,São 11 bandas de tração 250 e 12 lisas 230,PED0018631
+CH00360,MSG0410392,07/12/2026 14:53,Renan Domingues Serra,texto,"Mais 10 colas, 16 câmaras 1000x20, remendo, manchão e válvula",PED0018631
+CH00360,MSG0410393,07/12/2026 14:55,Renan Domingues Serra,texto,"Total de R$ 13.944, em 3x até 84 dias",PED0018631
+CH00360,MSG0410394,07/12/2026 14:58,Renan Domingues Serra,texto,"Cada dia sem material é serviço escapando, preciso disso pra ontem 🏃",PED0018631
+CH00360,MSG0410395,07/12/2026 15:00,Renan Domingues Serra,texto,Me deem essa força que eu não saio do pé da expedição até a carga chegar lá 😅,PED0018631
+CH00360,MSG0410396,07/12/2026 16:12,Renan Domingues Serra,texto,"Essa é das boas, hein! 🏍️",PED0018694
+CH00360,MSG0410397,07/12/2026 16:13,Renan Domingues Serra,texto,"Ronaldo, da Moto Shop Sol Nascente",PED0018694
+CH00360,MSG0410398,07/12/2026 16:14,Renan Domingues Serra,texto,Sempre pagou na hora e agora quer prazo pra levar mais peça de moto 👀,PED0018694
+CH00360,MSG0410399,07/12/2026 16:16,Renan Domingues Serra,texto,"21 pneus, 22 câmaras, 13 baterias e 17 pastilhas",PED0018694
+CH00360,MSG0410400,07/12/2026 16:18,Renan Domingues Serra,texto,"Dá R$ 5.190, em 3x, até 84 dias",PED0018694
+CH00360,MSG0410401,07/12/2026 16:21,Renan Domingues Serra,texto,Figura demais: o Ronaldo ajuda na festa da paróquia e já me intimou a ir comer pastel kkk,PED0018694
+CH00360,MSG0410402,07/12/2026 16:24,Renan Domingues Serra,texto,Ele quer reforçar a prateleira antes das férias,PED0018694
+CH00360,MSG0410403,07/12/2026 16:26,Renan Domingues Serra,texto,Aprova aí que eu prometo trazer pastel pra todo mundo 🥟😂,PED0018694
+CH00360,MSG0410404,07/12/2026 17:11,Renan Domingues Serra,texto,Pra fechar o dia com chave de ouro 🔑✨,PED0018700
+CH00360,MSG0410405,07/12/2026 17:12,Renan Domingues Serra,texto,"Kelly, da Borracharia e Pneus Líder",PED0018700
+CH00360,MSG0410406,07/12/2026 17:14,Renan Domingues Serra,texto,"Quer repor pneu e câmara, o estoque dela tá pedindo socorro",PED0018700
+CH00360,MSG0410407,07/12/2026 17:16,Renan Domingues Serra,texto,R$ 3.100 o total,PED0018700
+CH00360,MSG0410408,07/12/2026 17:17,Renan Domingues Serra,texto,"2 vezes, até 56 dias",PED0018700
+CH00360,MSG0410409,07/12/2026 17:19,Renan Domingues Serra,texto,"Ah, e ela paga tudo pela conta pessoal dela, tá?",PED0018700
+CH00360,MSG0410410,07/12/2026 17:21,Renan Domingues Serra,texto,Sempre em dia 👏,PED0018700
+CH00360,MSG0410411,07/12/2026 17:24,Renan Domingues Serra,texto,"Se sair até amanhã cedo, prometo que não encho mais ninguém hoje kkk",PED0018700
+CH00365,MSG0410412,07/12/2026 07:41,Jéssica Leite Batista,texto,"José Pinheiro, central de peças, catanduva",PED0018434
+CH00365,MSG0410413,07/12/2026 07:42,Jéssica Leite Batista,texto,me contou que perdeu o limite por atraso na segunda parcela,PED0018434
+CH00365,MSG0410414,07/12/2026 07:44,Jéssica Leite Batista,texto,quer voltar a comprar a prazo,PED0018434
+CH00365,MSG0410415,07/12/2026 07:45,Jéssica Leite Batista,texto,pedido de 9.900,PED0018434
+CH00365,MSG0410416,07/12/2026 07:47,Jéssica Leite Batista,texto,120 dias 4x,PED0018434
+CH00365,MSG0410417,07/12/2026 07:49,Jéssica Leite Batista,texto,uns 2 anos com a gente,PED0018434
+CH00365,MSG0410418,07/12/2026 07:52,Jéssica Leite Batista,texto,"anda estressado com o pedreiro, aliás",PED0018434
+CH00365,MSG0410419,07/12/2026 07:55,Jéssica Leite Batista,texto,vê se volta o limite,PED0018434
+CH00365,MSG0410420,07/12/2026 08:43,Jéssica Leite Batista,texto,limite pra Pneus Líder,PED0018448
+CH00365,MSG0410421,07/12/2026 08:43,Jéssica Leite Batista,texto,"taquaritinga, da Jaqueline",PED0018448
+CH00365,MSG0410422,07/12/2026 08:45,Jéssica Leite Batista,texto,"loja nova, montando estoque pro fim de ano",PED0018448
+CH00365,MSG0410423,07/12/2026 08:46,Jéssica Leite Batista,texto,"pneu 13, 14, 16 e de van, mais câmara",PED0018448
+CH00365,MSG0410424,07/12/2026 08:48,Jéssica Leite Batista,texto,"5.773,70",PED0018448
+CH00365,MSG0410425,07/12/2026 08:49,Jéssica Leite Batista,texto,45 dias,PED0018448
+CH00365,MSG0410426,07/12/2026 08:52,Jéssica Leite Batista,texto,não. 56 em 2x,PED0018448
+CH00365,MSG0410427,07/12/2026 08:53,Jéssica Leite Batista,texto,"2 meses comprando, paga em dia",PED0018448
+CH00365,MSG0410428,07/12/2026 08:57,Jéssica Leite Batista,texto,responde quando der,PED0018448
+CH00365,MSG0410429,07/12/2026 10:02,Jéssica Leite Batista,texto,Márcio vai fazer promoção de fim de ano,PED0018492
+CH00365,MSG0410430,07/12/2026 10:03,Jéssica Leite Batista,texto,"Pneus e Rodas Sales, catanduva",PED0018492
+CH00365,MSG0410431,07/12/2026 10:05,Jéssica Leite Batista,texto,"6 roda 15, 4 pneu 185/65 15, 8 pneu 13 e 12 câmara",PED0018492
+CH00365,MSG0410432,07/12/2026 10:06,Jéssica Leite Batista,texto,5.773,PED0018492
+CH00365,MSG0410433,07/12/2026 10:06,Jéssica Leite Batista,texto,"30 dias, 1x",PED0018492
+CH00365,MSG0410434,07/12/2026 10:10,Jéssica Leite Batista,texto,"promoção começa dia 14, tem que chegar antes",PED0018492
+CH00365,MSG0410435,07/12/2026 10:11,Jéssica Leite Batista,texto,consegue?,PED0018492
+CH00365,MSG0410436,07/12/2026 11:07,Jéssica Leite Batista,audio,,PED0018525
+CH00365,MSG0410437,07/12/2026 11:08,Jéssica Leite Batista,texto,"central de peças pit stop, taquaritinga",PED0018525
+CH00365,MSG0410438,07/12/2026 11:09,Jéssica Leite Batista,texto,"Emerson. comprava de outro fornecedor, 3 meses aqui",PED0018525
+CH00365,MSG0410439,07/12/2026 11:11,Jéssica Leite Batista,texto,"freio, suspensão, filtro. vai correia e vela junto",PED0018525
+CH00365,MSG0410440,07/12/2026 11:12,Jéssica Leite Batista,texto,14.838,PED0018525
+CH00365,MSG0410441,07/12/2026 11:12,Jéssica Leite Batista,texto,"45 dias, 1x",PED0018525
+CH00365,MSG0410442,07/12/2026 11:15,Jéssica Leite Batista,texto,"compra todo mês, paga em dia",PED0018525
+CH00365,MSG0410443,07/12/2026 11:19,Jéssica Leite Batista,texto,ele quer posição hoje,PED0018525
+CH00365,MSG0410444,07/12/2026 12:27,Jéssica Leite Batista,texto,pedido da Oficina de Motos da Praça,PED0018570
+CH00365,MSG0410445,07/12/2026 12:28,Jéssica Leite Batista,texto,taquaritinga. dona é a Raquel,PED0018570
+CH00365,MSG0410446,07/12/2026 12:29,Jéssica Leite Batista,texto,sempre pagou à vista,PED0018570
+CH00365,MSG0410447,07/12/2026 12:30,Jéssica Leite Batista,texto,dessa vez quer prazo pra levar mais,PED0018570
+CH00365,MSG0410448,07/12/2026 12:32,Jéssica Leite Batista,texto,"câmara 18, pneu 2.75-18, pastilha de cg",PED0018570
+CH00365,MSG0410449,07/12/2026 12:33,Jéssica Leite Batista,texto,1.205,PED0018570
+CH00365,MSG0410450,07/12/2026 12:33,Jéssica Leite Batista,texto,56 dias 2x,PED0018570
+CH00365,MSG0410451,07/12/2026 12:36,Jéssica Leite Batista,texto,"cliente há 20 meses, compra todo mês",PED0018570
+CH00365,MSG0410452,07/12/2026 12:41,Jéssica Leite Batista,texto,precisa essa semana. aguardo,PED0018570
+CH00365,MSG0410453,07/12/2026 13:39,Jéssica Leite Batista,texto,Cleber ficou quase um ano sem comprar,PED0018607
+CH00365,MSG0410454,07/12/2026 13:40,Jéssica Leite Batista,texto,voltou faz 2 meses,PED0018607
+CH00365,MSG0410455,07/12/2026 13:42,Jéssica Leite Batista,texto,"auto center Teixeira, catanduva",PED0018607
+CH00365,MSG0410456,07/12/2026 13:43,Jéssica Leite Batista,texto,agora quer 5.200,PED0018607
+CH00365,MSG0410457,07/12/2026 13:45,Jéssica Leite Batista,texto,60 dias em 2,PED0018607
+CH00365,MSG0410458,07/12/2026 13:48,Jéssica Leite Batista,texto,pra abastecer pro fim do ano,PED0018607
+CH00365,MSG0410459,07/12/2026 13:53,Jéssica Leite Batista,texto,olha pra mim,PED0018607
+CH00365,MSG0410460,07/12/2026 14:55,Jéssica Leite Batista,texto,"2.948, 60 dias, 2x",PED0018653
+CH00365,MSG0410461,07/12/2026 14:56,Jéssica Leite Batista,texto,"borracharia Pioneira, do Anderson",PED0018653
+CH00365,MSG0410462,07/12/2026 14:57,Jéssica Leite Batista,texto,taquaritinga,PED0018653
+CH00365,MSG0410463,07/12/2026 14:59,Jéssica Leite Batista,texto,quer aumentar o estoque,PED0018653
+CH00365,MSG0410464,07/12/2026 15:01,Jéssica Leite Batista,texto,"5 pneu 175/65 14, 16 câmara de moto 18, 8 cola",PED0018653
+CH00365,MSG0410465,07/12/2026 15:04,Jéssica Leite Batista,texto,compra todo mês,PED0018653
+CH00365,MSG0410466,07/12/2026 15:09,Jéssica Leite Batista,texto,entrega sem pressa. só preciso saber se libera,PED0018653
+CH00365,MSG0410467,07/12/2026 16:01,Jéssica Leite Batista,texto,"auto elétrica Rocha, catanduva",PED0018673
+CH00365,MSG0410468,07/12/2026 16:01,Jéssica Leite Batista,texto,Everton quer repor bateria,PED0018673
+CH00365,MSG0410469,07/12/2026 16:03,Jéssica Leite Batista,texto,valor 3.400,PED0018673
+CH00365,MSG0410470,07/12/2026 16:04,Jéssica Leite Batista,texto,30 dias 1x,PED0018673
+CH00365,MSG0410471,07/12/2026 16:06,Jéssica Leite Batista,texto,errei o prazo,PED0018673
+CH00365,MSG0410472,07/12/2026 16:06,Jéssica Leite Batista,texto,"*56 dias, 2x",PED0018673
+CH00365,MSG0410473,07/12/2026 16:09,Jéssica Leite Batista,texto,"tem parcela da Robbin atrasada, sei disso",PED0018673
+CH00365,MSG0410474,07/12/2026 16:12,Jéssica Leite Batista,texto,mas ele precisa das baterias essa semana,PED0018673
+CH00365,MSG0410475,07/12/2026 16:24,Jéssica Leite Batista,texto,dá pra liberar?,PED0018673
+CH00365,MSG0410476,07/12/2026 17:17,Jéssica Leite Batista,texto,pedido da Oficina de Motos Modelo,PED0018717
+CH00365,MSG0410477,07/12/2026 17:18,Jéssica Leite Batista,texto,"taquaritinga. dona é a Lilian, veio do maranhão faz alguns anos",PED0018717
+CH00365,MSG0410478,07/12/2026 17:19,Jéssica Leite Batista,texto,sempre pagou à vista,PED0018717
+CH00365,MSG0410479,07/12/2026 17:20,Jéssica Leite Batista,texto,dessa vez quer prazo pra levar mais,PED0018717
+CH00365,MSG0410480,07/12/2026 17:22,Jéssica Leite Batista,texto,"câmara 18, pneu 2.75-18, pastilha de cg",PED0018717
+CH00365,MSG0410481,07/12/2026 17:23,Jéssica Leite Batista,texto,1.205,PED0018717
+CH00365,MSG0410482,07/12/2026 17:23,Jéssica Leite Batista,texto,56 dias 2x,PED0018717
+CH00365,MSG0410483,07/12/2026 17:26,Jéssica Leite Batista,texto,"cliente há 20 meses, compra todo mês",PED0018717
+CH00365,MSG0410484,07/12/2026 17:31,Jéssica Leite Batista,texto,precisa essa semana. aguardo,PED0018717
+CH00372,MSG0410485,07/12/2026 07:42,Carla Pinheiro Rezende,texto,bom diaaa já começo a semana pedindo kkk,PED0018440
+CH00372,MSG0410486,07/12/2026 07:43,Carla Pinheiro Rezende,texto,"Borracharia Souza, Batatais, da Cristiane",PED0018440
+CH00372,MSG0410487,07/12/2026 07:44,Carla Pinheiro Rezende,texto,"ela vende pneu demais pro tamanho que tem, impressionante",PED0018440
+CH00372,MSG0410488,07/12/2026 07:45,Carla Pinheiro Rezende,texto,"quer um lote grande pro Natal: 25 pneu entre aro 15 e 16, câmara de carro e de moto e remendo",PED0018440
+CH00372,MSG0410489,07/12/2026 07:46,Carla Pinheiro Rezende,texto,"12.100, 56 dias em 2x",PED0018440
+CH00372,MSG0410490,07/12/2026 07:48,Carla Pinheiro Rezende,texto,"e ó, nunca atrasou um dia",PED0018440
+CH00372,MSG0410491,07/12/2026 07:55,Carla Pinheiro Rezende,texto,alguém aí?,PED0018440
+CH00372,MSG0410492,07/12/2026 08:01,Carla Pinheiro Rezende,texto,"o Natal tá aí, se demorar não adianta mais",PED0018440
+CH00372,MSG0410493,07/12/2026 08:07,Carla Pinheiro Rezende,texto,"assim que abrirem isso me respondem, por favor!!",PED0018440
+CH00372,MSG0410494,07/12/2026 08:52,Carla Pinheiro Rezende,texto,oi de novo,PED0018474
+CH00372,MSG0410495,07/12/2026 08:53,Carla Pinheiro Rezende,texto,"agora é a Fabiana, da Pneus e Rodas Vidal, tb em Batatais",PED0018474
+CH00372,MSG0410496,07/12/2026 08:54,Carla Pinheiro Rezende,texto,"revenda nova e pequenininha, vendeu e precisa repor",PED0018474
+CH00372,MSG0410497,07/12/2026 08:55,Carla Pinheiro Rezende,texto,"2.600 em 56 dias, 2x",PED0018474
+CH00372,MSG0410498,07/12/2026 08:57,Carla Pinheiro Rezende,texto,"tem 2 meses só, mas paga em dia",PED0018474
+CH00372,MSG0410499,07/12/2026 09:03,Carla Pinheiro Rezende,texto,viu?,PED0018474
+CH00372,MSG0410500,07/12/2026 09:11,Carla Pinheiro Rezende,texto,"é valor pequeno, dá pra ver rapidinho vai",PED0018474
+CH00372,MSG0410501,07/12/2026 09:20,Carla Pinheiro Rezende,texto,oiê 👀,PED0018474
+CH00372,MSG0410502,07/12/2026 10:18,Carla Pinheiro Rezende,texto,consegue analisar um de Franca pra mim agora?,PED0018519
+CH00372,MSG0410503,07/12/2026 10:19,Carla Pinheiro Rezende,texto,Borracharia Monteiro. o Hélio abriu em agosto e começou bem,PED0018519
+CH00372,MSG0410504,07/12/2026 10:20,Carla Pinheiro Rezende,texto,quer deixar um estoque mínimo montado antes das férias,PED0018519
+CH00372,MSG0410505,07/12/2026 10:22,Carla Pinheiro Rezende,texto,"coisa pouca: 4 pneu (2 aro 15 e 2 aro 16), câmara, válvula e cola",PED0018519
+CH00372,MSG0410506,07/12/2026 10:23,Carla Pinheiro Rezende,texto,"2.447,60, 60 dias em 2x",PED0018519
+CH00372,MSG0410507,07/12/2026 10:30,Carla Pinheiro Rezende,texto,e então?,PED0018519
+CH00372,MSG0410508,07/12/2026 10:41,Carla Pinheiro Rezende,texto,queria dar essa resposta pra ele ainda de manhã,PED0018519
+CH00372,MSG0410509,07/12/2026 10:50,Carla Pinheiro Rezende,texto,"me avisa nem que seja um ""tô vendo""",PED0018519
+CH00372,MSG0410510,07/12/2026 11:31,Carla Pinheiro Rezende,texto,"Carla aqui, tem um minutinho?",PED0018553
+CH00372,MSG0410511,07/12/2026 11:32,Carla Pinheiro Rezende,texto,"Auto Center Magalhães, de Franca",PED0018553
+CH00372,MSG0410512,07/12/2026 11:33,Carla Pinheiro Rezende,texto,a Luana quer peça de revisão pro movimento de dezembro,PED0018553
+CH00372,MSG0410513,07/12/2026 11:34,Carla Pinheiro Rezende,texto,"filtro de óleo, vela, amortecedor do Onix e uns pneu 14 e 16",PED0018553
+CH00372,MSG0410514,07/12/2026 11:35,Carla Pinheiro Rezende,texto,"8.468,50",PED0018553
+CH00372,MSG0410515,07/12/2026 11:36,Carla Pinheiro Rezende,texto,anota o prazo: 45 dias em 1x,PED0018553
+CH00372,MSG0410516,07/12/2026 11:38,Carla Pinheiro Rezende,texto,"ahh e ela casou mês passado, tá toda feliz 😍",PED0018553
+CH00372,MSG0410517,07/12/2026 11:45,Carla Pinheiro Rezende,texto,"e aí, deu pra olhar?",PED0018553
+CH00372,MSG0410518,07/12/2026 11:57,Carla Pinheiro Rezende,texto,"dezembro já começou gente, o movimento não espera",PED0018553
+CH00372,MSG0410519,07/12/2026 12:05,Carla Pinheiro Rezende,texto,"depois do almoço chamo de novo, hein",PED0018553
+CH00372,MSG0410520,07/12/2026 13:03,Carla Pinheiro Rezende,texto,URGENTE,PED0018591
+CH00372,MSG0410521,07/12/2026 13:04,Carla Pinheiro Rezende,texto,"Mecânica Dias, de Franca",PED0018591
+CH00372,MSG0410522,07/12/2026 13:05,Carla Pinheiro Rezende,texto,a Michele tá com carro parado esperando peça e precisa entregar antes do Natal,PED0018591
+CH00372,MSG0410523,07/12/2026 13:06,Carla Pinheiro Rezende,texto,são 6.300,PED0018591
+CH00372,MSG0410524,07/12/2026 13:07,Carla Pinheiro Rezende,texto,"45 dias, uma vez só",PED0018591
+CH00372,MSG0410525,07/12/2026 13:09,Carla Pinheiro Rezende,texto,"com banco ela tá com tudo em dia, tá?",PED0018591
+CH00372,MSG0410526,07/12/2026 13:15,Carla Pinheiro Rezende,texto,nada ainda?,PED0018591
+CH00372,MSG0410527,07/12/2026 13:19,Carla Pinheiro Rezende,texto,"sem a peça o carro não sai, passa esse na frente por favor",PED0018591
+CH00372,MSG0410528,07/12/2026 13:31,Carla Pinheiro Rezende,texto,tô esperando,PED0018591
+CH00372,MSG0410529,07/12/2026 14:32,Carla Pinheiro Rezende,texto,"oii, preciso de uma força aqui e é pra hoje",PED0018628
+CH00372,MSG0410530,07/12/2026 14:32,Carla Pinheiro Rezende,texto,"Central de Peças Barros, Franca",PED0018628
+CH00372,MSG0410531,07/12/2026 14:33,Carla Pinheiro Rezende,texto,"o Alex quer um pedido de suspensão e freio, 32.200",PED0018628
+CH00372,MSG0410532,07/12/2026 14:34,Carla Pinheiro Rezende,texto,120 dias em 4x,PED0018628
+CH00372,MSG0410533,07/12/2026 14:36,Carla Pinheiro Rezende,texto,"loja grande, compra todo mês com a gente, quer abastecer pro movimento de dezembro",PED0018628
+CH00372,MSG0410534,07/12/2026 14:37,Carla Pinheiro Rezende,texto,"e o sócio não tem problema nenhum no nome, pode olhar sem medo",PED0018628
+CH00372,MSG0410535,07/12/2026 14:43,Carla Pinheiro Rezende,texto,conseguiu ver?,PED0018628
+CH00372,MSG0410536,07/12/2026 14:49,Carla Pinheiro Rezende,texto,preciso fechar isso hoje pra mercadoria sair essa semana,PED0018628
+CH00372,MSG0410537,07/12/2026 14:55,Carla Pinheiro Rezende,texto,??,PED0018628
+CH00372,MSG0410538,07/12/2026 14:58,Carla Pinheiro Rezende,texto,"enquanto vcs não respondem fico aqui vendo os filhotes, a cachorra da loja deu cria kkk",PED0018628
+CH00372,MSG0410539,07/12/2026 15:04,Carla Pinheiro Rezende,texto,"gente é pedido de 32 mil, não deixa pra amanhã não",PED0018628
+CH00372,MSG0410540,07/12/2026 15:10,Carla Pinheiro Rezende,texto,"me dá um retorno pfvr, nem que seja pra dizer q tá analisando",PED0018628
+CH00372,MSG0410541,07/12/2026 15:46,Carla Pinheiro Rezende,texto,"socorro, comi demais no churrasco do Rogério e ainda tenho que trabalhar kkkk",PED0018664
+CH00372,MSG0410542,07/12/2026 15:47,Carla Pinheiro Rezende,texto,"mas vamos lá: Central de Peças Leite, Batatais",PED0018664
+CH00372,MSG0410543,07/12/2026 15:48,Carla Pinheiro Rezende,texto,ele quer repor filtro e pastilha pras revisões de fim de ano,PED0018664
+CH00372,MSG0410544,07/12/2026 15:50,Carla Pinheiro Rezende,texto,vai tb 6 bateria 70 e 9 disco da Strada,PED0018664
+CH00372,MSG0410545,07/12/2026 15:51,Carla Pinheiro Rezende,texto,"total 6.147, 45 dias 1x",PED0018664
+CH00372,MSG0410546,07/12/2026 15:53,Carla Pinheiro Rezende,texto,"4 meses com a gente, comprando todo mês e pagando certinho",PED0018664
+CH00372,MSG0410547,07/12/2026 16:02,Carla Pinheiro Rezende,texto,já olhou?,PED0018664
+CH00372,MSG0410548,07/12/2026 16:12,Carla Pinheiro Rezende,texto,queria fechar antes de ir embora,PED0018664
+CH00372,MSG0410549,07/12/2026 16:20,Carla Pinheiro Rezende,texto,não me deixa no vácuo 🙄,PED0018664
+CH00372,MSG0410550,07/12/2026 17:12,Carla Pinheiro Rezende,texto,antes de vcs encerrarem aí!,PED0018708
+CH00372,MSG0410551,07/12/2026 17:13,Carla Pinheiro Rezende,texto,"o Renato, da Pneus Cunha, em Franca",PED0018708
+CH00372,MSG0410552,07/12/2026 17:14,Carla Pinheiro Rezende,texto,"a loja dele tá bombando, comprando cada vez mais",PED0018708
+CH00372,MSG0410553,07/12/2026 17:15,Carla Pinheiro Rezende,texto,"quer segurar o estoque pra dezembro: pneu 14, 15 e 16, 5 roda de aço e câmara",PED0018708
+CH00372,MSG0410554,07/12/2026 17:16,Carla Pinheiro Rezende,texto,"11.587,50 em 30 dias, 1x",PED0018708
+CH00372,MSG0410555,07/12/2026 17:22,Carla Pinheiro Rezende,texto,me confirma que chegou?,PED0018708
+CH00372,MSG0410556,07/12/2026 17:30,Carla Pinheiro Rezende,texto,"se for ficar pra amanhã avisa, mas avisa!",PED0018708
+CH00372,MSG0410557,07/12/2026 17:38,Carla Pinheiro Rezende,texto,"vou cobrar cedinho, já tô falando",PED0018708
+CH00389,MSG0410558,07/12/2026 07:42,Bruno Rodavante,texto,bom dia,PED0018436
+CH00389,MSG0410559,07/12/2026 07:42,Bruno Rodavante,texto,caio abreu,PED0018436
+CH00389,MSG0410560,07/12/2026 07:43,Bruno Rodavante,texto,borracharia abreu,PED0018436
+CH00389,MSG0410561,07/12/2026 07:43,Bruno Rodavante,texto,aqui de jaboticabal,PED0018436
+CH00389,MSG0410562,07/12/2026 07:45,Bruno Rodavante,texto,o concorrente do lado fechou,PED0018436
+CH00389,MSG0410563,07/12/2026 07:45,Bruno Rodavante,texto,ele quer estar abastecido,PED0018436
+CH00389,MSG0410564,07/12/2026 07:47,Bruno Rodavante,texto,5 pneu e 3 camara,PED0018436
+CH00389,MSG0410565,07/12/2026 07:48,Bruno Rodavante,texto,1.700 e pouco,PED0018436
+CH00389,MSG0410566,07/12/2026 07:49,Bruno Rodavante,texto,"em 2x, 56 dias",PED0018436
+CH00389,MSG0410567,07/12/2026 07:51,Bruno Rodavante,texto,paga tudo certinho,PED0018436
+CH00389,MSG0410568,07/12/2026 07:51,Bruno Rodavante,texto,pode ir tranquilo,PED0018436
+CH00389,MSG0410569,07/12/2026 07:53,Bruno Rodavante,texto,"se der, responde ainda de manhã",PED0018436
+CH00389,MSG0410570,07/12/2026 07:53,Bruno Rodavante,texto,valeu 👍,PED0018436
+CH00389,MSG0410571,07/12/2026 08:50,Bruno Rodavante,texto,oi,PED0018470
+CH00389,MSG0410572,07/12/2026 08:50,Bruno Rodavante,texto,td bem?,PED0018470
+CH00389,MSG0410573,07/12/2026 08:51,Bruno Rodavante,texto,tenh um ped aqui,PED0018470
+CH00389,MSG0410574,07/12/2026 08:51,Bruno Rodavante,texto,eh da recapagem trubo,PED0018470
+CH00389,MSG0410575,07/12/2026 08:52,Bruno Rodavante,texto,fica em jabotcabal,PED0018470
+CH00389,MSG0410576,07/12/2026 08:52,Bruno Rodavante,texto,loja do lucinao,PED0018470
+CH00389,MSG0410577,07/12/2026 08:54,Bruno Rodavante,texto,ele qr repor banda,PED0018470
+CH00389,MSG0410578,07/12/2026 08:55,Bruno Rodavante,texto,p atender frotta antes do reccesso,PED0018470
+CH00389,MSG0410579,07/12/2026 08:57,Bruno Rodavante,texto,sao 8 banda 250 traçao e 7 lisa 230,PED0018470
+CH00389,MSG0410580,07/12/2026 08:58,Bruno Rodavante,texto,"leva tb remnedo, manchao e valvla",PED0018470
+CH00389,MSG0410581,07/12/2026 09:00,Bruno Rodavante,texto,total da uns 7.400,PED0018470
+CH00389,MSG0410582,07/12/2026 09:01,Bruno Rodavante,texto,pgto em 4x ate 120 dias,PED0018470
+CH00389,MSG0410583,07/12/2026 09:04,Bruno Rodavante,texto,ele prcisa receber ate sxta dia 11,PED0018470
+CH00389,MSG0410584,07/12/2026 09:05,Bruno Rodavante,texto,ve p mim pfv,PED0018470
+CH00389,MSG0410585,07/12/2026 10:03,Bruno Rodavante,texto,mais um,PED0018496
+CH00389,MSG0410586,07/12/2026 10:03,Bruno Rodavante,texto,moto peças prado,PED0018496
+CH00389,MSG0410587,07/12/2026 10:04,Bruno Rodavante,texto,é o márcio,PED0018496
+CH00389,MSG0410588,07/12/2026 10:06,Bruno Rodavante,texto,quer repor pro fim de ano,PED0018496
+CH00389,MSG0410589,07/12/2026 10:07,Bruno Rodavante,texto,36 camara de moto,PED0018496
+CH00389,MSG0410590,07/12/2026 10:07,Bruno Rodavante,texto,50 oleo 20w50,PED0018496
+CH00389,MSG0410591,07/12/2026 10:08,Bruno Rodavante,texto,30 pastilha cg/fan,PED0018496
+CH00389,MSG0410592,07/12/2026 10:09,Bruno Rodavante,texto,e kit relação,PED0018496
+CH00389,MSG0410593,07/12/2026 10:09,Bruno Rodavante,texto,"16 da biz, 17 da cg 160",PED0018496
+CH00389,MSG0410594,07/12/2026 10:11,Bruno Rodavante,texto,total 6.434,PED0018496
+CH00389,MSG0410595,07/12/2026 10:13,Bruno Rodavante,texto,ele tá com parcela da robbin atrasada,PED0018496
+CH00389,MSG0410596,07/12/2026 10:14,Bruno Rodavante,texto,tem jeito mesmo assim?,PED0018496
+CH00389,MSG0410597,07/12/2026 10:16,Bruno Rodavante,texto,me fala pra eu avisar ele,PED0018496
+CH00389,MSG0410598,07/12/2026 11:16,Bruno Rodavante,texto,opa,PED0018537
+CH00389,MSG0410599,07/12/2026 11:16,Bruno Rodavante,texto,carga grande agora,PED0018537
+CH00389,MSG0410600,07/12/2026 11:17,Bruno Rodavante,texto,pneus e rodas canadá,PED0018537
+CH00389,MSG0410601,07/12/2026 11:18,Bruno Rodavante,texto,"revenda grande de monte alto, do cláudio",PED0018537
+CH00389,MSG0410602,07/12/2026 11:20,Bruno Rodavante,texto,71 pneu de passeio,PED0018537
+CH00389,MSG0410603,07/12/2026 11:20,Bruno Rodavante,texto,9 roda aro 15 e 34 camara,PED0018537
+CH00389,MSG0410604,07/12/2026 11:23,Bruno Rodavante,texto,dá 25.750,PED0018537
+CH00389,MSG0410605,07/12/2026 11:24,Bruno Rodavante,texto,"ops, olhei errado",PED0018537
+CH00389,MSG0410606,07/12/2026 11:24,Bruno Rodavante,texto,é 27.550,PED0018537
+CH00389,MSG0410607,07/12/2026 11:26,Bruno Rodavante,texto,4x até 120 dias,PED0018537
+CH00389,MSG0410608,07/12/2026 11:28,Bruno Rodavante,texto,"claudio comprou moto nova, só fala nisso kkk",PED0018537
+CH00389,MSG0410609,07/12/2026 11:30,Bruno Rodavante,texto,quer descarregar antes do natal,PED0018537
+CH00389,MSG0410610,07/12/2026 11:31,Bruno Rodavante,texto,pra pegar as vendas de fim de ano,PED0018537
+CH00389,MSG0410611,07/12/2026 11:32,Bruno Rodavante,texto,aguardo,PED0018537
+CH00389,MSG0410612,07/12/2026 12:21,Bruno Rodavante,texto,tainá mesquita,PED0018564
+CH00389,MSG0410613,07/12/2026 12:21,Bruno Rodavante,texto,da funilaria,PED0018564
+CH00389,MSG0410614,07/12/2026 12:23,Bruno Rodavante,texto,quer farol e para choque,PED0018564
+CH00389,MSG0410615,07/12/2026 12:23,Bruno Rodavante,texto,"2 farol do onix, 2 para choque do hb20",PED0018564
+CH00389,MSG0410616,07/12/2026 12:24,Bruno Rodavante,texto,vai junto retrovisor da strada e lanterna do gol,PED0018564
+CH00389,MSG0410617,07/12/2026 12:26,Bruno Rodavante,texto,2.138,PED0018564
+CH00389,MSG0410618,07/12/2026 12:27,Bruno Rodavante,texto,é pra serviço que tá esperando peça,PED0018564
+CH00389,MSG0410619,07/12/2026 12:28,Bruno Rodavante,texto,libera?,PED0018564
+CH00389,MSG0410620,07/12/2026 13:38,Bruno Rodavante,texto,boa tarde,PED0018599
+CH00389,MSG0410621,07/12/2026 13:39,Bruno Rodavante,texto,"progresso, de monte alto",PED0018599
+CH00389,MSG0410622,07/12/2026 13:39,Bruno Rodavante,texto,borracharia do mauro,PED0018599
+CH00389,MSG0410623,07/12/2026 13:41,Bruno Rodavante,texto,quer repor estoque,PED0018599
+CH00389,MSG0410624,07/12/2026 13:42,Bruno Rodavante,texto,7 pneu,PED0018599
+CH00389,MSG0410625,07/12/2026 13:42,Bruno Rodavante,texto,9 camara e 4 pct de valvula,PED0018599
+CH00389,MSG0410626,07/12/2026 13:44,Bruno Rodavante,texto,3.219,PED0018599
+CH00389,MSG0410627,07/12/2026 13:46,Bruno Rodavante,texto,pediu um prazo mais folgado,PED0018599
+CH00389,MSG0410628,07/12/2026 13:46,Bruno Rodavante,texto,60 dias,PED0018599
+CH00389,MSG0410629,07/12/2026 13:47,Bruno Rodavante,texto,em 2x,PED0018599
+CH00389,MSG0410630,07/12/2026 13:49,Bruno Rodavante,texto,queria receber essa semana,PED0018599
+CH00389,MSG0410631,07/12/2026 13:50,Bruno Rodavante,texto,consegue?,PED0018599
+CH00389,MSG0410632,07/12/2026 14:56,Bruno Rodavante,texto,wagner simões,PED0018651
+CH00389,MSG0410633,07/12/2026 14:56,Bruno Rodavante,texto,"pneus primavera, monte alto",PED0018651
+CH00389,MSG0410634,07/12/2026 14:58,Bruno Rodavante,texto,veio de outro fornecedor,PED0018651
+CH00389,MSG0410635,07/12/2026 14:58,Bruno Rodavante,texto,tá com a gente faz 3 meses,PED0018651
+CH00389,MSG0410636,07/12/2026 14:59,Bruno Rodavante,texto,e paga em dia,PED0018651
+CH00389,MSG0410637,07/12/2026 15:01,Bruno Rodavante,texto,agora quer pneu de passeio,PED0018651
+CH00389,MSG0410638,07/12/2026 15:02,Bruno Rodavante,texto,valor final 9.100,PED0018651
+CH00389,MSG0410639,07/12/2026 15:04,Bruno Rodavante,texto,"quer receber logo, pra não ficar com buraco na prateleira",PED0018651
+CH00389,MSG0410640,07/12/2026 15:05,Bruno Rodavante,texto,qualquer dúvida chama,PED0018651
+CH00389,MSG0410641,07/12/2026 16:02,Bruno Rodavante,texto,"fala, blz?",PED0018675
+CH00389,MSG0410642,07/12/2026 16:02,Bruno Rodavante,texto,juliana gouveia,PED0018675
+CH00389,MSG0410643,07/12/2026 16:03,Bruno Rodavante,texto,"auto peças usadas, jaboticabal",PED0018675
+CH00389,MSG0410644,07/12/2026 16:05,Bruno Rodavante,texto,apareceu serviço pra ela,PED0018675
+CH00389,MSG0410645,07/12/2026 16:05,Bruno Rodavante,texto,quer um lote de peça nova,PED0018675
+CH00389,MSG0410646,07/12/2026 16:07,Bruno Rodavante,texto,7 bateria 150 de caminhão,PED0018675
+CH00389,MSG0410647,07/12/2026 16:08,Bruno Rodavante,texto,11 pastilha do hb20,PED0018675
+CH00389,MSG0410648,07/12/2026 16:08,Bruno Rodavante,texto,16 de gol/voyage,PED0018675
+CH00389,MSG0410649,07/12/2026 16:10,Bruno Rodavante,texto,6.600 e pouco,PED0018675
+CH00389,MSG0410650,07/12/2026 16:10,Bruno Rodavante,texto,em 3x,PED0018675
+CH00389,MSG0410651,07/12/2026 16:12,Bruno Rodavante,texto,entregando semana que vem tá ótimo,PED0018675
+CH00389,MSG0410652,07/12/2026 16:13,Bruno Rodavante,texto,obg,PED0018675
+CH00389,MSG0410653,07/12/2026 17:25,Bruno Rodavante,texto,Olá.,PED0018732
+CH00389,MSG0410654,07/12/2026 17:25,Bruno Rodavante,texto,Tudo bem?,PED0018732
+CH00389,MSG0410655,07/12/2026 17:26,Bruno Rodavante,texto,Tenho um pedido aqui.,PED0018732
+CH00389,MSG0410656,07/12/2026 17:26,Bruno Rodavante,texto,É da Recapagem Primavera.,PED0018732
+CH00389,MSG0410657,07/12/2026 17:27,Bruno Rodavante,texto,Fica em Jaboticabal.,PED0018732
+CH00389,MSG0410658,07/12/2026 17:27,Bruno Rodavante,texto,É a loja do Paulo.,PED0018732
+CH00389,MSG0410659,07/12/2026 17:29,Bruno Rodavante,texto,Ele quer repor banda.,PED0018732
+CH00389,MSG0410660,07/12/2026 17:30,Bruno Rodavante,texto,É para atender frota antes do recesso.,PED0018732
+CH00389,MSG0410661,07/12/2026 17:32,Bruno Rodavante,texto,São 8 bandas 250 de tração e 7 lisas 230.,PED0018732
+CH00389,MSG0410662,07/12/2026 17:33,Bruno Rodavante,texto,"Leva também remendo, manchão e válvula.",PED0018732
+CH00389,MSG0410663,07/12/2026 17:35,Bruno Rodavante,texto,O total dá uns R$ 7.400.,PED0018732
+CH00389,MSG0410664,07/12/2026 17:36,Bruno Rodavante,texto,"O pagamento é em 4 vezes, até 120 dias.",PED0018732
+CH00389,MSG0410665,07/12/2026 17:39,Bruno Rodavante,texto,"Ele precisa receber até sexta, dia 11.",PED0018732
+CH00389,MSG0410666,07/12/2026 17:40,Bruno Rodavante,texto,"Veja para mim, por favor.",PED0018732
+CH00391,MSG0410667,07/12/2026 07:38,+55 16 90773-8950,texto,"Olá, tudo bem? Aqui é o José, vendedor da Rodavante.",PED0018431
+CH00391,MSG0410668,07/12/2026 07:39,+55 16 90773-8950,texto,"Gostaria de solicitar uma análise de crédito para a Auto Peças Avenida, de Serrana.",PED0018431
+CH00391,MSG0410669,07/12/2026 07:41,+55 16 90773-8950,texto,O responsável pela loja é o Sr. Fernando Porto.,PED0018431
+CH00391,MSG0410670,07/12/2026 07:42,+55 16 90773-8950,texto,"Ele pretende fazer um pedido de R$ 4.000,00, para ter mercadoria na loja agora em dezembro.",PED0018431
+CH00391,MSG0410671,07/12/2026 07:44,+55 16 90773-8950,texto,"O prazo seria de 56 dias, em duas parcelas.",PED0018431
+CH00391,MSG0410672,07/12/2026 07:47,+55 16 90773-8950,texto,"É nosso cliente há 22 meses e compra todos os meses, em média R$ 5.800,00.",PED0018431
+CH00391,MSG0410673,07/12/2026 07:49,+55 16 90773-8950,texto,Informo também que ele fez um acordo com a Robbin em julho e vem pagando.,PED0018431
+CH00391,MSG0410674,07/12/2026 07:52,+55 16 90773-8950,texto,"Se for possível, gostaria de um retorno ainda nesta semana, para não atrasar a entrega.",PED0018431
+CH00391,MSG0410675,07/12/2026 07:53,+55 16 90773-8950,texto,Agradeço desde já e fico no aguardo.,PED0018431
+CH00391,MSG0410676,07/12/2026 08:53,+55 16 90773-8950,texto,"Bom dia. Encaminho um pedido da Moto Peças Carvalho, de Jardinópolis.",PED0018479
+CH00391,MSG0410677,07/12/2026 08:54,+55 16 90773-8950,texto,O Sr. Diego Carvalho precisa de kit relação e pneu de moto para atender o movimento de dezembro.,PED0018479
+CH00391,MSG0410678,07/12/2026 08:57,+55 16 90773-8950,texto,No mesmo pedido seguem também baterias de moto e óleo 20W50.,PED0018479
+CH00391,MSG0410679,07/12/2026 08:58,+55 16 90773-8950,texto,"O total fica em torno de R$ 2.400,00, para pagamento em 45 dias, em parcela única.",PED0018479
+CH00391,MSG0410680,07/12/2026 09:02,+55 16 90773-8950,texto,É um cliente que paga em dia.,PED0018479
+CH00391,MSG0410681,07/12/2026 09:03,+55 16 90773-8950,texto,"Poderiam avaliar a liberação, por gentileza? Muito obrigado.",PED0018479
+CH00391,MSG0410682,07/12/2026 10:04,+55 16 90773-8950,texto,"Prezados, tenho um pedido com certa urgência.",PED0018498
+CH00391,MSG0410683,07/12/2026 10:05,+55 16 90773-8950,texto,"É da Funilaria Pit Stop, em Orlândia. Quem responde pela oficina é a Sra. Aline Barros.",PED0018498
+CH00391,MSG0410684,07/12/2026 10:07,+55 16 90773-8950,texto,"Ela está com serviços de seguradora na fila e depende de farol, lanterna e para-choque para dar andamento.",PED0018498
+CH00391,MSG0410685,07/12/2026 10:09,+55 16 90773-8950,texto,"São R$ 2.200,00, em 56 dias, divididos em duas vezes.",PED0018498
+CH00391,MSG0410686,07/12/2026 10:12,+55 16 90773-8950,texto,"O valor está dentro do que ela costuma comprar por mês, e os pagamentos são feitos em dia.",PED0018498
+CH00391,MSG0410687,07/12/2026 10:13,+55 16 90773-8950,texto,"Quanto antes houver uma posição, melhor, para os carros não ficarem esperando peça.",PED0018498
+CH00391,MSG0410688,07/12/2026 10:14,+55 16 90773-8950,texto,Fico à disposição.,PED0018498
+CH00391,MSG0410689,07/12/2026 11:08,+55 16 90773-8950,texto,"Gostaria de tirar uma dúvida e, ao mesmo tempo, encaminhar um pedido.",PED0018526
+CH00391,MSG0410690,07/12/2026 11:09,+55 16 90773-8950,texto,Uma cliente que sempre pagou à vista pode passar a comprar a prazo?,PED0018526
+CH00391,MSG0410691,07/12/2026 11:11,+55 16 90773-8950,texto,"Trata-se da Sra. Gisele Abreu, da Borracharia e Pneus Abreu, em Jardinópolis.",PED0018526
+CH00391,MSG0410692,07/12/2026 11:13,+55 16 90773-8950,texto,"Para o fim do ano ela vai levar bem mais mercadoria do que o normal, e por isso prefere parcelar.",PED0018526
+CH00391,MSG0410693,07/12/2026 11:15,+55 16 90773-8950,texto,"São 43 câmaras aro 13/14, 42 câmaras de moto aro 18 e 4 pacotes de válvula.",PED0018526
+CH00391,MSG0410694,07/12/2026 11:16,+55 16 90773-8950,texto,"Total de R$ 2.979,00, em 56 dias, duas parcelas.",PED0018526
+CH00391,MSG0410695,07/12/2026 11:19,+55 16 90773-8950,texto,Ela comentou também que está reformando a casa.,PED0018526
+CH00391,MSG0410696,07/12/2026 11:21,+55 16 90773-8950,texto,Aguardo a orientação de vocês.,PED0018526
+CH00391,MSG0410697,07/12/2026 12:33,+55 16 90773-8950,texto,"Boa tarde. Acabo de sair da Funilaria e Pintura Sol Nascente, em Orlândia.",PED0018589
+CH00391,MSG0410698,07/12/2026 12:34,+55 16 90773-8950,texto,"A propósito, o café de lá é o melhor de toda a rota.",PED0018589
+CH00391,MSG0410699,07/12/2026 12:36,+55 16 90773-8950,texto,A Sra. Alessandra Peixoto quer farol e lanterna para os serviços de fim de ano.,PED0018589
+CH00391,MSG0410700,07/12/2026 12:38,+55 16 90773-8950,texto,"Ficaram 3 faróis do Onix e 3 lanternas do Gol G6, além de 2 retrovisores da Strada e 2 baterias 60Ah.",PED0018589
+CH00391,MSG0410701,07/12/2026 12:39,+55 16 90773-8950,texto,"Valor: R$ 2.362,00. Condição: 45 dias, pagamento único.",PED0018589
+CH00391,MSG0410702,07/12/2026 12:41,+55 16 90773-8950,texto,Ela é cliente há 17 meses e paga em dia.,PED0018589
+CH00391,MSG0410703,07/12/2026 12:43,+55 16 90773-8950,texto,O ideal para ela é receber antes das festas.,PED0018589
+CH00391,MSG0410704,07/12/2026 12:44,+55 16 90773-8950,texto,Muito obrigado pela atenção.,PED0018589
+CH00391,MSG0410705,07/12/2026 13:42,+55 16 90773-8950,texto,Preciso consultar vocês sobre um pedido que foge um pouco do habitual.,PED0018613
+CH00391,MSG0410706,07/12/2026 13:43,+55 16 90773-8950,texto,"O cliente é a Pneus Paulista, de Jardinópolis, do Sr. Ivan Nunes.",PED0018613
+CH00391,MSG0410707,07/12/2026 13:45,+55 16 90773-8950,texto,"Desta vez ele pede que a entrega seja feita em Franca, na Avenida Joaquim Bertoni, 749.",PED0018613
+CH00391,MSG0410708,07/12/2026 13:46,+55 16 90773-8950,texto,"Segundo ele, vai abrir um ponto lá, e a mercadoria é para esse novo endereço.",PED0018613
+CH00391,MSG0410709,07/12/2026 13:49,+55 16 90773-8950,texto,"O valor do pedido é de R$ 7.600,00.",PED0018613
+CH00391,MSG0410710,07/12/2026 13:50,+55 16 90773-8950,texto,"O pagamento seria em 90 dias, em três parcelas.",PED0018613
+CH00391,MSG0410711,07/12/2026 13:54,+55 16 90773-8950,texto,"Ele compra conosco há cerca de dois anos, todos os meses.",PED0018613
+CH00391,MSG0410712,07/12/2026 13:55,+55 16 90773-8950,texto,"Por transparência, informo que atrasa pagamentos com alguma frequência.",PED0018613
+CH00391,MSG0410713,07/12/2026 13:58,+55 16 90773-8950,texto,"Como o endereço de entrega é diferente, achei melhor avisar antes. Poderiam me orientar, por favor?",PED0018613
+CH00391,MSG0410714,07/12/2026 14:50,+55 16 90773-8950,texto,"Olá, tudo bem? Aqui é o José, vendedor da Rodavante.",PED0018639
+CH00391,MSG0410715,07/12/2026 14:51,+55 16 90773-8950,texto,"Gostaria de solicitar uma análise de crédito para a Auto Peças Boa Estrada, de Serrana.",PED0018639
+CH00391,MSG0410716,07/12/2026 14:53,+55 16 90773-8950,texto,"O responsável pela loja é o Sr. Everton Maciel, que me contou que acabou de se separar.",PED0018639
+CH00391,MSG0410717,07/12/2026 14:54,+55 16 90773-8950,texto,"Ele pretende fazer um pedido de R$ 4.000,00, para ter mercadoria na loja agora em dezembro.",PED0018639
+CH00391,MSG0410718,07/12/2026 14:56,+55 16 90773-8950,texto,"O prazo seria de 56 dias, em duas parcelas.",PED0018639
+CH00391,MSG0410719,07/12/2026 14:59,+55 16 90773-8950,texto,"É nosso cliente há 22 meses e compra todos os meses, em média R$ 5.800,00.",PED0018639
+CH00391,MSG0410720,07/12/2026 15:01,+55 16 90773-8950,texto,Informo também que ele fez um acordo com a Robbin em julho e vem pagando.,PED0018639
+CH00391,MSG0410721,07/12/2026 15:04,+55 16 90773-8950,texto,"Se for possível, gostaria de um retorno ainda nesta semana, para não atrasar a entrega.",PED0018639
+CH00391,MSG0410722,07/12/2026 15:05,+55 16 90773-8950,texto,Agradeço desde já e fico no aguardo.,PED0018639
+CH00391,MSG0410723,07/12/2026 16:11,+55 16 90773-8950,texto,"Segue para análise o pedido da Auto Peças Usadas Bernardes, de Orlândia.",PED0018696
+CH00391,MSG0410724,07/12/2026 16:12,+55 16 90773-8950,texto,"O proprietário, Sr. João Ramos, quer formar estoque de freio e filtro.",PED0018696
+CH00391,MSG0410725,07/12/2026 16:15,+55 16 90773-8950,texto,"São 34 pastilhas dianteiras, entre HB20 e Onix/Prisma, e 39 filtros de ar para Onix e Strada.",PED0018696
+CH00391,MSG0410726,07/12/2026 16:16,+55 16 90773-8950,texto,"Fica em R$ 3.674,60, para 60 dias em duas parcelas.",PED0018696
+CH00391,MSG0410727,07/12/2026 16:19,+55 16 90773-8950,texto,"A loja é nova e está conosco há 4 meses, mas ele já trabalhava no ramo antes.",PED0018696
+CH00391,MSG0410728,07/12/2026 16:20,+55 16 90773-8950,texto,Nesse período comprou todos os meses e pagou em dia.,PED0018696
+CH00391,MSG0410729,07/12/2026 16:23,+55 16 90773-8950,texto,"Se houver resposta até quarta-feira, consigo incluir na próxima entrega.",PED0018696
+CH00391,MSG0410730,07/12/2026 16:24,+55 16 90773-8950,texto,Obrigado e tenham uma boa tarde.,PED0018696
+CH00391,MSG0410731,07/12/2026 17:11,+55 16 90773-8950,texto,Desculpem o horário. Ainda consigo registrar um pedido hoje?,PED0018706
+CH00391,MSG0410732,07/12/2026 17:12,+55 16 90773-8950,texto,"É da Borracharia Giro Certo, em Orlândia, do Sr. Ivan Pinto.",PED0018706
+CH00391,MSG0410733,07/12/2026 17:14,+55 16 90773-8950,texto,Ele quer pneus de passeio para vender em dezembro.,PED0018706
+CH00391,MSG0410734,07/12/2026 17:15,+55 16 90773-8950,texto,"O valor é de R$ 1.900,00, em 56 dias, duas parcelas.",PED0018706
+CH00391,MSG0410735,07/12/2026 17:18,+55 16 90773-8950,texto,"Peço desculpas, informei o valor errado.",PED0018706
+CH00391,MSG0410736,07/12/2026 17:18,+55 16 90773-8950,texto,"O correto é R$ 1.700,00.",PED0018706
+CH00391,MSG0410737,07/12/2026 17:20,+55 16 90773-8950,texto,"É uma compra normal dele, sem nada de diferente.",PED0018706
+CH00391,MSG0410738,07/12/2026 17:22,+55 16 90773-8950,texto,"Se não for possível ver hoje, amanhã pela manhã está ótimo. Boa noite.",PED0018706
