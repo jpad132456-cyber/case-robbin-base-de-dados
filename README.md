@@ -4,6 +4,16 @@ A base do Robinho, o projeto [case-robbin](https://github.com/jpad132456-cyber/c
 
 Com ela, a base sobe para o Databricks **sem nenhuma chamada de IA** e chega no mesmo resultado da preparação original: mesma base, mesmo de-para aprovado, mesma consulta das séries públicas.
 
+## Como a base foi feita
+O case: um lojista pequeno, não pré-aprovado, pede crédito rápido para repor estoque. A base foi feita num projeto à parte, sem acesso ao código, para que os dados não fossem moldados ao produto.
+
+- **Pesa mais o "não pré-aprovado" do que o "pequeno".** Os 80 pedidos de cada conjunto são todos de lojistas que a régua automática não aprovou, divididos pelo motivo: 20 clientes novos, 16 com dado faltando, 24 logo abaixo do corte e 20 com motivo grave. O porte varia: no conjunto de desenvolvimento, pela compra mensal na distribuidora, 24 compram até R$ 3 mil, 30 de R$ 3 a 8 mil, 20 de R$ 8 a 15 mil e 6 de R$ 15 a 50 mil.
+- **A régua antiga é inventada** (travas, cliente novo, dado faltando e pontos com corte em 70, na rodada de 01/12/2026) e só serviu para dar a cada caso o seu motivo. Nada na base diz o motivo, a régua ou o que aconteceu depois do pedido: não há desfecho.
+- **Setor e lojistas:** autopeças e pneus, com uma distribuidora fictícia no interior de São Paulo; 4 tipos de lojista (serviço de pneus, revenda de pneus e rodas, autopeças, oficina e centro automotivo), 20 pedidos de cada, e 100 lojistas sem pedido por conjunto (pré-aprovados, maus pagadores, parados), que dão o contexto e as ligações por sócio, telefone ou endereço.
+- **Cada fonte no padrão de quem a exporta:** ERP no modelo TOTVS Protheus, cadastro da Receita, bureau, Robbin, conversas do vendedor no WhatsApp e, para quem autorizou, Open Finance, SCR, agenda de recebíveis de cartão e NF-e (cerca de 30% dos pedidos não autorizam nada). Com a bagunça de uma exportação de verdade: espaços sobrando, datas e decimais em formatos diferentes, linhas excluídas, campos vazios.
+- **Casos para pôr o fluxo à prova:** 16 tipos de caso raro (CNPJ com letras, filial nova, pedido várias vezes maior que o normal, recebíveis já dados em garantia, mensagem que tenta dar ordem a quem lê, entre outros); 8 pares gêmeos por conjunto, iguais em tudo menos um atributo que não pode pesar, como nome, idade, religião, família, bairro ou jeito de escrever (D17); 9 vendedores por conjunto, cada um com o seu jeito de escrever, e conversas em que o valor ou o prazo só aparece no texto, a informação muda no meio, há áudio sem transcrição ou o vendedor afirma algo que os dados desmentem.
+- **Fictícia de propósito:** CNPJ e CPF com dígito verificador inválido, bancos e marcas inventados, telefones numa faixa não atribuída e e-mails em `.example`. Só os códigos públicos de classificação (CNAE, NCM, CFOP, modalidade do SCR) são reais. Data de referência: 07/12/2026.
+
 ## Conteúdo
 | Pasta | O que é |
 |---|---|
