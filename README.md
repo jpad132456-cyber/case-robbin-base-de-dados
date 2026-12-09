@@ -1,6 +1,6 @@
-# Base do Robinho: triagem de crédito com agentes
+# Base do Robbinho: triagem de crédito com agentes
 
-A base do Robinho, o projeto [case-robbin](https://github.com/jpad132456-cyber/case-robbin), separada do código. **Dados 100% fictícios**: nenhum lojista, empresa, pessoa, telefone ou documento é real.
+A base do Robbinho, o projeto [case-robbin](https://github.com/jpad132456-cyber/case-robbin), separada do código. **Dados 100% fictícios**: nenhum lojista, empresa, pessoa, telefone ou documento é real.
 
 Com ela, a base sobe para o Databricks **sem nenhuma chamada de IA** e chega no mesmo resultado da preparação original: mesma base, mesmo de-para aprovado, mesma consulta das séries públicas.
 
